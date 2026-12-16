@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://beranto-seo.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url><loc>https://beranto-seo.com/apropos</loc></url>
   <url><loc>https://beranto-seo.com/cas-clients</loc></url>
   <url>
     <loc>https://beranto-seo.com/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://beranto-seo.com/blog/externalisation-madagascar</loc>
@@ -69,5 +69,9 @@
    <url>
     <loc>https://beranto-seo.com/blog/redacteur-web-seo-freelance</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/blog/tarif-referencement-naturel</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
