@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Migration: How to Keep Your Rankings When You Change Domain | Beranto</title>
+<meta name="description" content="SEO migration: change host or domain without losing your rankings. 301 redirects, URL mapping and monitoring after launch day.">
+<link rel="canonical" href="https://beranto-seo.com/en/blog/site-migration-seo">
+<link rel="alternate" hreflang="fr" href="https://beranto-seo.com/blog/migration-site-preserver-seo">
+<link rel="alternate" hreflang="en" href="https://beranto-seo.com/en/blog/site-migration-seo">
+<link rel="alternate" hreflang="x-default" href="https://beranto-seo.com/blog/migration-site-preserver-seo">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SEO Migration: How to Keep Your Rankings When You Change Domain | Beranto">
+<meta property="og:description" content="SEO migration: change host or domain without losing your rankings. 301 redirects, URL mapping and monitoring after launch day.">
+<meta property="og:url" content="https://beranto-seo.com/en/blog/site-migration-seo">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://beranto-seo.com/images/portrait-redaction-migration.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEO Migration: How to Keep Your Rankings When You Change Domain | Beranto">
+<meta name="twitter:description" content="SEO migration: change host or domain without losing your rankings. 301 redirects, URL mapping and monitoring after launch day.">
+<meta name="twitter:image" content="https://beranto-seo.com/images/portrait-redaction-migration.jpg">
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+
+<style>
+:root{--bg:#F5F6F3;--bg-card:#FFFFFF;--ink:#14212B;--ink-soft:#51636D;--ink-faint:#66777F;--accent:#1F7A5C;--accent-soft:#E4F1EA;--link:#1A56DB;--line:#DDE2DE;--radius:14px;--display:'Space Grotesk', system-ui, sans-serif;--body:'Inter', system-ui, sans-serif;--mono:'JetBrains Mono', 'Courier New', monospace;--maxw:760px;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{display:block;max-width:100%;}
+a{color:var(--link);}
+h1,h2,h3{font-family:var(--display);letter-spacing:-0.01em;color:var(--ink);margin:0;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,246,243,0.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;}
+.nav .brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:0.85rem;font-weight:500;color:var(--ink);text-decoration:none;}
+.nav .brand .dot{color:var(--accent);}
+.nav .brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line);}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;}
+.nav a.navlink{text-decoration:none;font-size:0.88rem;color:var(--ink-soft);font-weight:500;transition:color .15s ease;}
+.nav a.navlink:hover{color:var(--accent);}
+.nav-toggle{display:none;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:0.92rem;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:1px solid transparent;}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);font-family:var(--mono);}
+.btn-ghost:hover{border-color:var(--ink);}
+.article-header{padding:56px 0 32px;}
+.breadcrumb{font-family:var(--mono);font-size:0.78rem;color:var(--ink-faint);margin-bottom:20px;text-decoration:none;display:inline-block;}
+.breadcrumb:hover{color:var(--accent);}
+.eyebrow{font-family:var(--mono);font-size:0.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;display:block;margin-bottom:14px;}
+.article-header h1{font-size:clamp(1.9rem, 3.4vw, 2.5rem);line-height:1.18;font-weight:700;margin-bottom:16px;}
+.meta{font-family:var(--mono);font-size:0.8rem;color:var(--ink-faint);}
+.author{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:0.92rem;color:var(--ink-soft);}
+.author a{color:var(--accent);font-weight:600;text-decoration:none;}
+.author a:hover{text-decoration:underline;}
+.hero-figure{margin:0 0 40px;}
+.hero-figure img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:var(--radius);display:block;}
+article.content{padding-bottom:64px;font-size:1.05rem;color:var(--ink);}
+article.content p{margin:0 0 22px;color:var(--ink-soft);}
+article.content h2{font-size:1.4rem;font-weight:700;margin:44px 0 16px;color:var(--ink);}
+article.content h3{font-size:1.15rem;font-weight:600;margin:32px 0 12px;color:var(--ink);}
+article.content ul,article.content ol{margin:0 0 22px;padding-left:22px;color:var(--ink-soft);}
+article.content li{margin-bottom:8px;}
+article.content strong{color:var(--ink);}
+article.content em{font-style:italic;}
+article.content code{font-family:var(--mono);font-size:0.9em;background:var(--accent-soft);padding:2px 6px;border-radius:4px;}
+.pull-quote{background:var(--ink);border-radius:var(--radius);padding:32px 34px;margin:36px 0;position:relative;overflow:hidden;}
+.pull-quote p{font-family:var(--display);font-size:1.15rem;font-weight:600;color:#fff;line-height:1.45;margin:0;}
+hr.rule{border:none;border-top:1px solid var(--line);margin:44px 0;}
+.article-footer{padding:32px 0 64px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.article-footer a{font-family:var(--mono);font-size:0.85rem;text-decoration:none;color:var(--accent);}
+footer.site{background:var(--ink);color:#EDEFEC;padding:64px 0 32px;}
+.footer-head{max-width:1080px;margin:0 auto;padding:0 28px 44px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;border-bottom:1px solid rgba(255,255,255,0.12);}
+footer.site h2{color:#fff;font-size:clamp(1.6rem, 2.4vw, 2rem);margin-bottom:14px;}
+footer.site .lede{color:#AEBAB8;font-size:1rem;max-width:44ch;}
+.copy-btn{background:none;border:none;color:#7F9188;font-family:var(--mono);font-size:0.72rem;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline;}
+.copy-btn:hover{color:#8FD6B8;}
+.footer-bottom{max-width:1080px;margin:0 auto;padding:26px 28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:0.8rem;color:#7F9188;}
+.footer-bottom .badges{display:flex;gap:8px;}
+.chip{font-family:var(--mono);font-size:0.72rem;color:var(--ink);background:var(--accent-soft);border:1px solid #CFE6DA;padding:5px 11px;border-radius:100px;}
+.footer-bottom .chip{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#AEBAB8;}
+@media (max-width:860px){
+.footer-head{grid-template-columns:1fr;}
+.nav ul{position:fixed;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow-y:auto;transition:max-height .25s ease;}
+.nav ul.open{max-height:min(70vh, 500px);}
+.nav ul li{width:100%;}
+.nav a.navlink{display:block;padding:14px 28px;border-top:1px solid var(--line);}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;}
+}
+@media (max-width:700px){
+.hero-figure img{max-height:280px;}
+.wrap{padding:0 20px;}
+.article-header{padding:48px 0 28px;}
+}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto;}
+*{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+.btn{font-family:var(--body);cursor:pointer;justify-content:center;}
+.btn-primary{background:var(--ink);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,33,43,0.18);}
+.nav ul{align-items:center;}
+.nav-cta{padding:9px 16px;font-size:0.85rem;}
+footer.site .lede{margin-bottom:22px;}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;}
+.footer-links .btn-ghost{border-color:rgba(255,255,255,0.25);color:#fff;}
+.contact-direct{margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:#AEBAB8;}
+.contact-direct a{color:#fff;text-decoration:none;}
+.contact-direct a:hover{color:#8FD6B8;}
+.copy-btn{color:#AEBAB8;font-size:0.75rem;}
+form.contact{display:flex;flex-direction:column;gap:14px;}
+form.contact label{font-family:var(--mono);font-size:0.75rem;color:#AEBAB8;display:flex;flex-direction:column;gap:6px;}
+form.contact input,form.contact textarea,form.contact select{font:inherit;font-family:var(--body);font-size:0.95rem;color:#fff;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:8px;padding:11px 13px;}
+form.contact select option{color:#14212B;}
+form.contact textarea{min-height:110px;resize:vertical;}
+form.contact .btn-primary{background:#fff;color:var(--ink);align-self:flex-start;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.footer-bottom p{color:#9DAEA6;}
+@media (max-width:860px){
+  .nav ul{position:absolute;top:100%;}
+  .nav-cta{margin:14px 28px;}
+  .nav-toggle{width:40px;height:40px;font-size:1.1rem;color:var(--ink);}
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "SEO migration: how to keep your rankings when changing domain",
+ "description": "SEO migration: change host or domain without losing your rankings. 301 redirects, URL mapping and monitoring after launch day.",
+ "image": "https://beranto-seo.com/images/portrait-redaction-migration.jpg",
+ "mainEntityOfPage": "https://beranto-seo.com/en/blog/site-migration-seo",
+ "datePublished": "2026-09-22",
+ "dateModified": "2026-09-22",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/en/about"
+ },
+ "publisher": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/"
+ }
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="nav">
+<a class="brand" href="/en/">
+<img src="/images/Beranto-Logo-Vector.svg" alt="Herinirina Beranto, SEO logo" width="36" height="36" class="brand-logo">
+<span class="brand-text">Beranto <span class="dot">.</span> seo</span>
+</a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul id="navList">
+      <li><a class="navlink" href="/en/case-studies">Case studies</a></li>
+      <li><a class="navlink" href="/en/#methode">Process</a></li>
+      <li><a class="navlink" href="/en/blog/" aria-current="page" style="color:var(--accent);">Blog</a></li>
+      <li><a class="navlink" href="/en/about">About</a></li>
+      <li><a class="navlink" href="/blog/migration-site-preserver-seo" hreflang="fr" lang="fr">FR</a></li>
+      <li><a class="btn btn-primary nav-cta" href="#contact">Contact me</a></li>
+    </ul>
+</div>
+</header>
+<main>
+<div class="wrap article-header">
+<a class="breadcrumb" href="/en/blog/">← Back to the blog</a>
+<span class="eyebrow">Technical SEO</span>
+<h1>SEO migration: how to keep your rankings when changing domain</h1>
+<span class="meta">22 September 2026 · 8 min read</span>
+<div class="author">Written by <a href="/en/about">Beranto</a> · <a href="/en/blog/eeat">EEAT editorial conventions</a></div>
+</div>
+<div class="wrap">
+<figure class="hero-figure">
+<img src="/images/portrait-redaction-migration.jpg" alt="Beranto at his desk with his laptop open, preparing a website migration" width="1200" height="440" fetchpriority="high">
+</figure>
+<article class="content">
+<p>An <strong>SEO migration</strong> (changing host, domain name, or both) is often treated as a purely technical subject: you move files, reconfigure DNS, and the site is live somewhere else. From an SEO point of view, it is a different story altogether. Every URL that changes address without a clean redirect, every page that disappears from the new index before the old one is deindexed, is <strong>accumulated authority</strong> leaving without warning.</p>
+<p>I recently migrated my own portfolio from one host to another, and the job looks a lot like what I handle for clients: less a question of tools than of sequence. What follows is the checklist I follow, in the order in which it really matters.</p>
+<h2>Preparing your SEO migration: map what exists</h2>
+<p>The first mistake is to migrate first and check afterwards. Before touching a single file, you need a <strong>complete list of indexed URLs</strong>: a Search Console export, completed by a crawl (Screaming Frog will do) to catch pages Search Console has not reported yet. This list is your reference throughout the project, to check that no URL gets lost on the way.</p>
+<p>It is also the moment to record the <strong>existing signals</strong> that must be reproduced identically on the new platform: title tags and meta descriptions, heading structure, structured data, sitemap.xml, robots.txt. A change of host should change none of these, but this is exactly the kind of detail that gets lost in the rush of a deployment.</p>
+<h2>The heart of the matter: 301 redirects</h2>
+<p>If one thing must be perfect in a migration, it is the match between each old URL and its new destination. One <strong>301 redirect</strong> per page, to the closest equivalent on the new site, never in bulk to the home page. A generic redirect to the home page tells Google that nothing corresponds, which dilutes authority instead of transferring it.</p>
+<p>On my own migration, the difficulty was not redirecting (Cloudflare and Netlify both handle this without problems), but doing it in the right technical place: a misplaced <code>netlify.toml</code> file can conflict with Cloudflare's own redirect handling. The detail that blocks everything is almost never the redirect strategy itself, but where you declare it.</p>
+<div class="pull-quote"><p>A technically successful migration is a site that works. An SEO-successful migration is a site that works and has forgotten nothing along the way.</p></div>
+<h2>Redirect checklist for an SEO migration</h2>
+<p>Before approving the redirect plan, I run every URL in the reference file through this list:</p>
+<ul><li><strong>One old URL, one destination</strong>: the closest equivalent, as a <strong>301</strong> (permanent redirect), with no intermediate step.</li>
+<li><strong>No redirect chains</strong>: going from A to B and then to C slows crawling and multiplies the risk of error. Each old URL must reach its destination in a single hop.</li>
+<li><strong>URL variants</strong>: http and https, with and without www, with and without trailing slash, <code>.html</code> version. All must converge on the one clean URL. A forgotten variant stays indexed as a duplicate and splits the page's signal.</li>
+<li><strong>A consistent canonical</strong>: each destination page carries a self-referencing canonical and appears in the sitemap. A canonical still pointing to the old address contradicts the redirect, a mechanism I detail in my article on <a href="/en/blog/canonical-tag-errors"><strong>canonical tag errors</strong></a> and fixed in one of my <a href="/en/case-studies"><strong>SEO case studies</strong></a>.</li>
+<li><strong>Up-to-date internal links</strong>: menu, footer and in-article links point to the new URLs, not to addresses that redirect.</li>
+<li><strong>A test before switching</strong>: crawl the list of old URLs to check that each returns a 301 to a page returning 200.</li></ul>
+<h2>Launch day: the most fragile window</h2>
+<p>Between the moment the new site goes live and the moment Google has finished recrawling it, there is a window during which both versions of the site may coexist in search engines' eyes. A few habits reduce the risk:</p>
+<ul><li><strong>Check the robots.txt</strong> of the new environment as an absolute priority. A <code>Disallow: /</code> left over from a test environment blocks indexing of the entire new site, often for several days before anyone notices.</li>
+<li><strong>Submit the new sitemap.xml</strong> immediately in Search Console, checking that the property matches the new domain, or the new configuration if hosting changes without a domain change.</li>
+<li><strong>Use Search Console's change of address tool</strong> if the domain name changes, once both properties are verified and the 301 redirects are in place.</li>
+<li><strong>Check indexing with <code>site:</code></strong> over the following days, to spot an abnormal gap between the number of known pages and the number actually indexed.</li></ul>
+<p>This is exactly what I followed after my own switch: new property verified in Search Console, sitemap updated and submitted as soon as the site was actually live, rather than afterwards.</p>
+<h2>After the migration: monitor, do not just hope</h2>
+<p>Rankings never stabilise instantly after a migration. A temporary drop lasting a few days to a few weeks is normal, while Google recrawls and reassigns signals to the new URLs. What should raise an alarm is not a passing dip, but a <strong>drop that does not recover</strong> after that time, or a query that disappears entirely from the rankings when it used to appear. In that case, the reflex is the same as for diagnosing <a href="/en/blog/keyword-cannibalisation"><strong>keyword cannibalisation</strong></a>: filter the query in Search Console and check which URL Google now associates with that page, to confirm the redirect has been understood and followed.</p>
+<p>A second signal deserves attention: <a href="/en/blog/crawled-currently-not-indexed"><strong>pages crawled but not indexed after a migration</strong></a>. If migrated URLs remain in that status beyond a few weeks, it is often a sign of content judged redundant, weak internal linking or an inconsistent canonical, to be handled page by page.</p>
+<hr class="rule">
+<h3>What to remember</h3>
+<p>An SEO migration is only risky if it is treated as a purely technical subject. Map what exists before migrating, redirect each URL individually rather than in bulk, check robots.txt and the sitemap as soon as you go live, then monitor the following weeks: four simple steps, but it is their order that protects the rankings you have earned. The rest (choice of host, DNS configuration, performance of the new server) matters, but never costs traffic if the SEO fundamentals of the switch have been respected.</p>
+</article>
+</div>
+<div class="wrap article-footer">
+<a href="/en/blog/">← All articles</a>
+<a href="#contact">Discuss a migration or a redesign →</a>
+</div>
+</main>
+<footer class="site" id="contact">
+  <div class="footer-head">
+    <div>
+      <h2>Let's work together.</h2>
+      <p class="lede">An SEO content project, a technical audit or an editorial overhaul? Get in touch and I'll reply within 24 hours.</p>
+      <div class="footer-links">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/herinirina-beranto-4b4932333" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="contact-direct">
+        <a href="mailto:herinirinaberanto@gmail.com">herinirinaberanto@gmail.com</a>
+        <button class="copy-btn" id="copyEmail" type="button">copy</button><br>
+        <a href="tel:+261342375859">+261 34 23 758 59</a> · Antananarivo, Madagascar
+      </p>
+    </div>
+    <form class="contact" id="contactForm" method="POST" action="https://formspree.io/f/xnpjywpw">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="language" value="en">
+        <input type="hidden" name="_subject" value="New message from beranto-seo.com (EN)">
+        <label>Name<input type="text" name="nom" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Project type
+        <select name="projet">
+          <option>SEO content writing</option>
+          <option>Technical audit</option>
+          <option>Editorial strategy</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p id="formStatus" role="status" style="font-size:0.9rem;color:#8FD6B8;margin:0;"></p>
+    </form>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Herinirina Beranto Rafalinjanahary · <a href="/mentions-legales" style="color:#C5CFCC" hreflang="fr">Legal notice (FR)</a> · <a href="/politique-de-confidentialite" style="color:#C5CFCC" hreflang="fr">Privacy (FR)</a></p>
+    <div class="badges"><span class="chip">Available for freelance work</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+var btn=document.getElementById('navToggle'),list=document.getElementById('navList');
+btn.addEventListener('click',function(){var open=list.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});
+list.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){list.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
+})();
+(function(){
+var c=document.getElementById('copyEmail');
+if(!c)return;
+c.addEventListener('click',function(){navigator.clipboard.writeText('herinirinaberanto@gmail.com').then(function(){var o=c.textContent;c.textContent='copied!';setTimeout(function(){c.textContent=o;},1800);});});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    st.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();st.textContent='Thank you, your message has been sent. I will reply within 24 hours.';}
+        else{st.textContent='Your message could not be sent. Please email me directly.';}
+      })
+      .catch(function(){st.textContent='Your message could not be sent. Please email me directly.';});
+  });
+})();
+</script>
+</body>
+</html>

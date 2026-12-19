@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canonical Tag Errors: How They Can Block Indexing | Beranto</title>
+<meta name="description" content="A misconfigured canonical tag can make dozens of pages invisible on Google. Diagnosis, fix and prevention, step by step.">
+<link rel="canonical" href="https://beranto-seo.com/en/blog/canonical-tag-errors">
+<link rel="alternate" hreflang="fr" href="https://beranto-seo.com/blog/erreur-balise-canonical">
+<link rel="alternate" hreflang="en" href="https://beranto-seo.com/en/blog/canonical-tag-errors">
+<link rel="alternate" hreflang="x-default" href="https://beranto-seo.com/blog/erreur-balise-canonical">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Erreur de balise canonical : comment elle peut bloquer toute l'indexation d'un site">
+<meta property="og:description" content="A misconfigured canonical tag can make dozens of pages invisible on Google. Diagnosis, fix and prevention, step by step.">
+<meta property="og:url" content="https://beranto-seo.com/en/blog/canonical-tag-errors">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://beranto-seo.com/images/rapport-erreur-de-balise-canonical.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Erreur de balise canonical : comment elle peut bloquer toute l'indexation d'un site">
+<meta name="twitter:description" content="A misconfigured canonical tag can make dozens of pages invisible on Google. Diagnosis, fix and prevention, step by step.">
+<meta name="twitter:image" content="https://beranto-seo.com/images/rapport-erreur-de-balise-canonical.webp">
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+
+<style>
+:root{--bg:#F5F6F3;--bg-card:#FFFFFF;--ink:#14212B;--ink-soft:#51636D;--ink-faint:#66777F;--accent:#1F7A5C;--accent-soft:#E4F1EA;--link:#1A56DB;--line:#DDE2DE;--radius:14px;--display:'Space Grotesk', system-ui, sans-serif;--body:'Inter', system-ui, sans-serif;--mono:'JetBrains Mono', 'Courier New', monospace;--maxw:760px;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{display:block;max-width:100%;}
+a{color:var(--link);}
+h1,h2,h3{font-family:var(--display);letter-spacing:-0.01em;color:var(--ink);margin:0;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,246,243,0.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;}
+.nav .brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:0.85rem;font-weight:500;color:var(--ink);text-decoration:none;}
+.nav .brand .dot{color:var(--accent);}
+.nav .brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line);}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;}
+.nav a.navlink{text-decoration:none;font-size:0.88rem;color:var(--ink-soft);font-weight:500;transition:color .15s ease;}
+.nav a.navlink:hover{color:var(--accent);}
+.nav-toggle{display:none;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:0.92rem;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:1px solid transparent;}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);font-family:var(--mono);}
+.btn-ghost:hover{border-color:var(--ink);}
+.article-header{padding:56px 0 32px;}
+.breadcrumb{font-family:var(--mono);font-size:0.78rem;color:var(--ink-faint);margin-bottom:20px;text-decoration:none;display:inline-block;}
+.breadcrumb:hover{color:var(--accent);}
+.eyebrow{font-family:var(--mono);font-size:0.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;display:block;margin-bottom:14px;}
+.article-header h1{font-size:clamp(1.9rem, 3.4vw, 2.5rem);line-height:1.18;font-weight:700;margin-bottom:16px;}
+.meta{font-family:var(--mono);font-size:0.8rem;color:var(--ink-faint);}
+.author{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:0.92rem;color:var(--ink-soft);}
+.author a{color:var(--accent);font-weight:600;text-decoration:none;}
+.author a:hover{text-decoration:underline;}
+.hero-figure{margin:0 0 40px;}
+.hero-figure img{width:100%;height:auto;border-radius:var(--radius);display:block;border:1px solid var(--line);box-shadow:0 20px 44px -22px rgba(20,33,43,0.28);}
+.hero-figure figcaption{font-family:var(--mono);font-size:0.76rem;color:var(--ink-faint);margin-top:10px;}
+article.content{padding-bottom:64px;font-size:1.05rem;color:var(--ink);}
+article.content p{margin:0 0 22px;color:var(--ink-soft);}
+article.content h2{font-size:1.4rem;font-weight:700;margin:44px 0 16px;color:var(--ink);}
+article.content h3{font-size:1.15rem;font-weight:600;margin:32px 0 12px;color:var(--ink);}
+article.content ul,article.content ol{margin:0 0 22px;padding-left:22px;color:var(--ink-soft);}
+article.content li{margin-bottom:8px;}
+article.content strong{color:var(--ink);}
+article.content em{font-style:italic;}
+article.content code{font-family:var(--mono);font-size:0.88em;background:var(--accent-soft);color:var(--ink);padding:2px 6px;border-radius:5px;}
+pre.code-block{background:var(--ink);color:#EDEFEC;border-radius:var(--radius);padding:20px 24px;margin:0 0 22px;overflow-x:auto;font-family:var(--mono);font-size:0.86rem;line-height:1.6;}
+pre.code-block code{background:none;color:inherit;padding:0;font-size:inherit;}
+.pull-quote{background:var(--ink);border-radius:var(--radius);padding:32px 34px;margin:36px 0;position:relative;overflow:hidden;}
+.pull-quote p{font-family:var(--display);font-size:1.15rem;font-weight:600;color:#fff;line-height:1.45;margin:0;}
+article.content .pull-quote p{color:#fff;margin:0;}
+hr.rule{border:none;border-top:1px solid var(--line);margin:44px 0;}
+.article-footer{padding:32px 0 64px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.article-footer a{font-family:var(--mono);font-size:0.85rem;text-decoration:none;color:var(--accent);}
+footer.site{background:var(--ink);color:#EDEFEC;padding:64px 0 32px;}
+.footer-head{max-width:1080px;margin:0 auto;padding:0 28px 44px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;border-bottom:1px solid rgba(255,255,255,0.12);}
+footer.site h2{color:#fff;font-size:clamp(1.6rem, 2.4vw, 2rem);margin-bottom:14px;}
+footer.site .lede{color:#AEBAB8;font-size:1rem;max-width:44ch;}
+.copy-btn{background:none;border:none;color:#7F9188;font-family:var(--mono);font-size:0.72rem;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline;}
+.copy-btn:hover{color:#8FD6B8;}
+.footer-bottom{max-width:1080px;margin:0 auto;padding:26px 28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:0.8rem;color:#7F9188;}
+.footer-bottom .badges{display:flex;gap:8px;}
+.chip{font-family:var(--mono);font-size:0.72rem;color:var(--ink);background:var(--accent-soft);border:1px solid #CFE6DA;padding:5px 11px;border-radius:100px;}
+.footer-bottom .chip{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#AEBAB8;}
+@media (max-width:860px){
+.footer-head{grid-template-columns:1fr;}
+.nav ul{position:fixed;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow-y:auto;transition:max-height .25s ease;}
+.nav ul.open{max-height:min(70vh, 500px);}
+.nav ul li{width:100%;}
+.nav a.navlink{display:block;padding:14px 28px;border-top:1px solid var(--line);}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;}
+}
+@media (max-width:700px){
+.wrap{padding:0 20px;}
+.article-header{padding:48px 0 28px;}
+pre.code-block{padding:16px 18px;font-size:0.8rem;}
+}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto;}
+*{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+.btn{font-family:var(--body);cursor:pointer;justify-content:center;}
+.btn-primary{background:var(--ink);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,33,43,0.18);}
+.nav ul{align-items:center;}
+.nav-cta{padding:9px 16px;font-size:0.85rem;}
+footer.site .lede{margin-bottom:22px;}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;}
+.footer-links .btn-ghost{border-color:rgba(255,255,255,0.25);color:#fff;}
+.contact-direct{margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:#AEBAB8;}
+.contact-direct a{color:#fff;text-decoration:none;}
+.contact-direct a:hover{color:#8FD6B8;}
+.copy-btn{color:#AEBAB8;font-size:0.75rem;}
+form.contact{display:flex;flex-direction:column;gap:14px;}
+form.contact label{font-family:var(--mono);font-size:0.75rem;color:#AEBAB8;display:flex;flex-direction:column;gap:6px;}
+form.contact input,form.contact textarea,form.contact select{font:inherit;font-family:var(--body);font-size:0.95rem;color:#fff;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:8px;padding:11px 13px;}
+form.contact select option{color:#14212B;}
+form.contact textarea{min-height:110px;resize:vertical;}
+form.contact .btn-primary{background:#fff;color:var(--ink);align-self:flex-start;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.footer-bottom p{color:#9DAEA6;}
+@media (max-width:860px){
+  .nav ul{position:absolute;top:100%;}
+  .nav-cta{margin:14px 28px;}
+  .nav-toggle{width:40px;height:40px;font-size:1.1rem;color:var(--ink);}
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Canonical tag errors: how one can block the indexing of an entire site (and how to fix it)",
+ "description": "A misconfigured canonical tag can make dozens of pages invisible on Google. Diagnosis, fix and prevention, step by step.",
+ "image": "https://beranto-seo.com/images/rapport-erreur-de-balise-canonical.webp",
+ "mainEntityOfPage": "https://beranto-seo.com/en/blog/canonical-tag-errors",
+ "datePublished": "2026-10-28",
+ "dateModified": "2026-10-28",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/en/about"
+ },
+ "publisher": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is the difference between a canonical tag and a 301 redirect?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A 301 redirect permanently moves one URL to another: the old one is no longer accessible. The canonical tag leaves both pages accessible but tells Google which one to index."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Google always respect the canonical tag?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It is one signal among others. If your redirects, sitemap and internal links say something else, Google may choose another canonical URL."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What does \"Alternate page with proper canonical tag\" mean in Search Console?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Google recognised the page's canonical and indexed the designated URL instead. That is normal for an intended duplicate, but a problem if strategic pages appear there."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you have several canonical tags on one page?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. If they contradict each other, Google may ignore them all. One tag per page, in the <code>&lt;head&gt;</code>."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the canonical tag work with noindex pages?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is better not to combine them. A canonical to a noindex page sends two contradictory signals: neither page will be indexed properly."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="nav">
+<a class="brand" href="/en/">
+<img src="/images/Beranto-Logo-Vector.svg" alt="Herinirina Beranto, SEO logo" width="36" height="36" class="brand-logo">
+<span class="brand-text">Beranto <span class="dot">.</span> seo</span>
+</a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul id="navList">
+      <li><a class="navlink" href="/en/case-studies">Case studies</a></li>
+      <li><a class="navlink" href="/en/#methode">Process</a></li>
+      <li><a class="navlink" href="/en/blog/" aria-current="page" style="color:var(--accent);">Blog</a></li>
+      <li><a class="navlink" href="/en/about">About</a></li>
+      <li><a class="navlink" href="/blog/erreur-balise-canonical" hreflang="fr" lang="fr">FR</a></li>
+      <li><a class="btn btn-primary nav-cta" href="#contact">Contact me</a></li>
+    </ul>
+</div>
+</header>
+<main>
+<div class="wrap article-header">
+<a class="breadcrumb" href="/en/blog/">← Back to the blog</a>
+<span class="eyebrow">Technical SEO</span>
+<h1>Canonical tag errors: how one can block the indexing of an entire site (and how to fix it)</h1>
+<span class="meta">28 October 2026 · 10 min read</span>
+<div class="author">Written by <a href="/en/about">Beranto</a></div>
+</div>
+<div class="wrap">
+<figure class="hero-figure">
+<img src="/images/rapport-erreur-de-balise-canonical.webp" alt="Google Search Console coverage report showing the "URL with incorrect canonical tag" error on 124 excluded pages" width="800" height="560" fetchpriority="high">
+<figcaption>Search Console: the "URL with incorrect canonical tag" error reported on 124 pages.</figcaption>
+</figure>
+<article class="content">
+<p>A single misplaced tag can make a large part of your site disappear from Google's results. No penalty, no red alert, no error message on the site: the pages are simply ignored, and traffic erodes without anyone understanding why.</p>
+<p>This is the typical scenario of a site-wide <strong>canonical tag error</strong>. One badly configured rule in the theme, a misconfigured SEO plugin or a botched migration, and dozens of pages tell Google they are not the version to index.</p>
+<p>In this article, you will see how the <strong>canonical tag</strong> works, how to diagnose the error in Search Console and in the source code, how to fix it step by step, and how to stop it coming back. I draw on a case met during a technical audit, where the indexing of an entire site was blocked by a single rule.</p>
+<h2>What is a canonical tag?</h2>
+<p>The <strong>canonical tag</strong> (also called the <code>rel="canonical"</code> link) is a line of code placed in the <code>&lt;head&gt;</code> of a page. It tells Google which is the main version of a piece of content when several URLs display the same thing or nearly.</p>
+<p>Here is what a correct <strong>HTML canonical tag</strong> looks like:</p>
+<pre class="code-block"><code>&lt;link rel="canonical" href="https://example.com/page" /&gt;</code></pre>
+<p>Its role is to consolidate signals. If the same page exists with and without parameters, as a printable version or a mobile version, <strong>canonical tags</strong> tell Google: "This is the URL to index, and it is the one that should receive the credit for links and traffic."</p>
+<p>One important point: the canonical is a <strong>signal</strong>, not an order. Google takes it into account with other clues (redirects, sitemap, internal linking), and may choose another URL if it judges the signals inconsistent.</p>
+<h2>Why a canonical tag error can block indexing</h2>
+<p>The mechanism is simple: if a page's canonical points to another URL, Google considers the page only a copy and sets it aside. If that designation is wrong, it is the right page that disappears from the index. Three configurations come up regularly.</p>
+<h3>A canonical pointing to the wrong URL</h3>
+<p>Typically a staging domain, an old domain or an HTTP version left in the theme. In the case presented at the top of this article, the tag pointed to an external domain: all the pages concerned declared that their content belonged to another site.</p>
+<h3>A canonical pointing to a generic page</h3>
+<p>All product pages or articles designate the home page or a category page as the reference version. Google concludes these pages are duplicates of the generic page, and does not index them.</p>
+<h3>A looping or conflicting canonical</h3>
+<p>Page A points to page B, which points to page A. Or the canonical conflicts with a redirect, a <code>noindex</code> tag or an hreflang tag. Faced with contradictory signals, Google makes its own choice, rarely the one you hoped for.</p>
+<h3>The concrete consequences</h3>
+<ul><li><strong>Pages not indexed</strong>: they no longer appear in results, even on their exact title.</li>
+<li><strong>Diluted authority</strong>: inbound links to these pages benefit the designated URL, not you.</li>
+<li><strong>Dedicated statuses in Search Console</strong>: "Alternate page with proper canonical tag" or "Duplicate without user-selected canonical".</li></ul>
+<p>On the audited site, Search Console put 124 pages in the "URL with incorrect canonical tag" error, out of 326 excluded pages in total. No alert had reached the client: the only symptom was a gradual drop in impressions.</p>
+<h2>How to diagnose a canonical tag error</h2>
+<h3>Via Google Search Console</h3>
+<p>This is the starting point. Open the <strong>Page indexing</strong> report and look at the list of exclusion reasons. The canonical-related statuses are:</p>
+<ul><li><strong>Alternate page with proper canonical tag</strong>: Google followed the canonical and indexed another URL. Normal for a real duplicate, problematic for a strategic page.</li>
+<li><strong>Duplicate without user-selected canonical</strong>: Google found a duplicate and no canonical helps it decide.</li>
+<li><strong>Duplicate, Google chose different canonical than user</strong>: your canonical is ignored in favour of another URL.</li></ul>
+<p>Then click an example URL and use the <strong>URL Inspection tool</strong>. It shows side by side the user-declared canonical and the one Google selected. If the two differ, you have found the problem.</p>
+<h3>Via the source code</h3>
+<p>Display the page's source code (<code>Ctrl + U</code>) and search for <code>rel="canonical"</code>. Check three things: the tag is unique, it is in the <code>&lt;head&gt;</code>, and its URL matches the page itself.</p>
+<p>To scale up, several free or free-tier tools are enough:</p>
+<ul><li>a Chrome extension such as SEO Meta in 1 Click, to read the canonical in one click;</li>
+<li><strong>Screaming Frog</strong> in its free version (up to 500 URLs), "Canonicals" tab, which lists the pages whose canonical differs from their URL.</li></ul>
+<h3>The signs that should alert you</h3>
+<ul><li>many pages in "Discovered - currently not indexed" or "Crawled - currently not indexed";</li>
+<li>a sudden drop in impressions, with no visible algorithm change;</li>
+<li><strong>canonical tags</strong> that all point to the same URL;</li>
+<li>a recently migrated or redesigned site, with a modified theme or SEO plugin.</li></ul>
+<h2>How to fix a canonical tag error</h2>
+<p>Here is the method I apply, in order:</p>
+<ol><li><strong>Identify the right canonical URL</strong> for each page: generally the URL itself, in HTTPS, without needless parameters.</li>
+<li><strong>Fix the tag at source</strong>: SEO plugin setting, theme template, or manual code. Fixing page by page is pointless if the faulty rule is global.</li>
+<li><strong>Check for conflicts</strong>: several canonical tags, redirects, hreflang, noindex.</li>
+<li><strong>Update the sitemap</strong> so it contains only canonical, indexable URLs with a 200 status.</li>
+<li><strong>Request reindexing</strong> in Search Console, through URL Inspection for priority pages, then validating the fix for the whole batch.</li>
+<li><strong>Track progress over 2 to 4 weeks</strong>: reindexing is not instant.</li></ol>
+<h3>Special case: a site-wide canonicalisation error</h3>
+<p>When the error affects the whole site, the cause is almost always a single one: a badly filled base URL variable, a plugin option or a shared page template. Look for the rule, not the pages. Once the rule is fixed, all canonicals regenerate at once.</p>
+<h3>Best practices for writing the tag</h3>
+<ul><li>use an <strong>absolute URL</strong> (with the full domain);</li>
+<li>always in <strong>HTTPS</strong>, with or without "www" depending on your main version, consistently;</li>
+<li>without tracking parameters (<code>?utm_source=...</code>);</li>
+<li>one tag per page, in the <code>&lt;head&gt;</code>.</li></ul>
+<pre class="code-block"><code>&lt;!-- Correct --&gt;
+&lt;link rel="canonical" href="https://mysite.com/product-1" /&gt;
+
+&lt;!-- Wrong: external domain --&gt;
+&lt;link rel="canonical" href="https://another-domain.com/" /&gt;</code></pre>
+<h2>Common mistakes to avoid</h2>
+<ul><li><strong>Pointing all pages to the homepage</strong>: Google then treats them as duplicates of the home page.</li>
+<li><strong>Using a relative URL</strong> instead of an absolute one: it may be misinterpreted depending on context.</li>
+<li><strong>Having several canonical tags</strong> on the same page, often because the theme and a plugin add to each other.</li>
+<li><strong>Pointing to a noindex or redirected page</strong>: the target page cannot be indexed, so neither can anything pointing to it.</li>
+<li><strong>Forgetting to update canonicals after a migration</strong>: they keep designating the old domain. I cover this in detail in the article on <a href="/en/blog/site-migration-seo">site migration without losing your SEO</a>.</li></ul>
+<div class="pull-quote"><p>A canonical is never a technical detail. It is a statement your site makes to Google, page after page: "this is what matters".</p></div>
+<h2>How to use canonical tags well day to day</h2>
+<h3>When to use them</h3>
+<ul><li>URLs with <strong>parameters</strong> (sorting, filters, tracking) that display the same content;</li>
+<li><strong>printable versions</strong> or variants of the same page;</li>
+<li>very similar content, such as near-identical product pages;</li>
+<li>content republished on another site, with a canonical to the original source.</li></ul>
+<h3>When not to use them</h3>
+<p>Do not use the canonical to hide an underlying problem. Two pages targeting the same keyword are not settled with a canonical: you have to decide on substance, as I explain in the article on <a href="/en/blog/keyword-cannibalisation">keyword cannibalisation</a>. And do not use it on genuinely different pages hoping to "group" them.</p>
+<h3>Canonical and 301 redirect</h3>
+<p>The canonical <strong>does not replace a 301 redirect</strong>. With a 301, the old URL is no longer accessible: the visitor and Google are sent to the new one. With a canonical, both URLs remain accessible and Google chooses which one it indexes. If a page has permanently disappeared, a redirect is the right answer.</p>
+<h3>Consistency with internal linking and the sitemap</h3>
+<p>Signals must all point the same way: internal links, the sitemap and the canonical must designate the same URL. A well-built <a href="/en/blog/topic-clusters-internal-linking">topic cluster</a> helps naturally, since each internal link points to the main version of the page.</p>
+<h2>Case study: how I unblocked the indexing of an entire site</h2>
+<p><strong>Context.</strong> A showcase site with about a hundred content pages, whose traffic fell week after week with no editorial change. The client saw no error on the site.</p>
+<p><strong>Diagnosis.</strong> In Search Console, the indexing report showed 124 pages in the "URL with incorrect canonical tag" error, out of 326 exclusions. URL Inspection showed that the declared canonical designated an external domain. The source code confirmed it: the same wrong tag on every page concerned, which pointed to a global rule rather than individual errors.</p>
+<p><strong>Corrective action.</strong> I found the faulty rule in the theme settings, then replaced it with automatic generation of the canonical from each page's URL. The sitemap was regenerated and cleaned, then I started the fix validation in Search Console and requested indexing of the priority pages.</p>
+<p><strong>Observed result.</strong> The pages gradually came back into the index over a few weeks, and the indexing report cleaned up as validation proceeded. A single fix at source was enough, because the cause was unique.</p>
+<p>This kind of case echoes what I wrote in the article on <a href="/en/blog/eeat">EEAT</a>: excellent content published on a technically inconsistent site loses much of its value.</p>
+<h2>Frequently asked questions about the canonical tag</h2>
+<h3>What is the difference between a canonical tag and a 301 redirect?</h3>
+<p>A 301 redirect permanently moves one URL to another: the old one is no longer accessible. The canonical tag leaves both pages accessible but tells Google which one to index.</p>
+<h3>Does Google always respect the canonical tag?</h3>
+<p>No. It is one signal among others. If your redirects, sitemap and internal links say something else, Google may choose another canonical URL.</p>
+<h3>What does "Alternate page with proper canonical tag" mean in Search Console?</h3>
+<p>Google recognised the page's canonical and indexed the designated URL instead. That is normal for an intended duplicate, but a problem if strategic pages appear there.</p>
+<h3>Can you have several canonical tags on one page?</h3>
+<p>No. If they contradict each other, Google may ignore them all. One tag per page, in the <code>&lt;head&gt;</code>.</p>
+<h3>Does the canonical tag work with noindex pages?</h3>
+<p>It is better not to combine them. A canonical to a noindex page sends two contradictory signals: neither page will be indexed properly.</p>
+<hr class="rule">
+<h2>Conclusion</h2>
+<p>A well-managed <strong>canonical tag</strong> protects your indexing; a badly configured one can block it without any warning message. Remember the approach: spot exclusion statuses in Search Console, check the source code, fix the rule at source, clean the sitemap, then follow reindexing over 2 to 4 weeks.</p>
+<p>If your impressions are falling for no clear reason, or if you have just migrated your site, an audit of <strong>canonical tags</strong> is one of the first checks to run. I carry out this kind of <a href="#contact">technical audit</a> and fix for sites of all sizes.</p>
+</article>
+</div>
+<div class="wrap article-footer">
+<a href="/en/blog/">← All articles</a>
+<a href="#contact">Discuss a content project →</a>
+</div>
+</main>
+<footer class="site" id="contact">
+  <div class="footer-head">
+    <div>
+      <h2>Let's work together.</h2>
+      <p class="lede">An SEO content project, a technical audit or an editorial overhaul? Get in touch and I'll reply within 24 hours.</p>
+      <div class="footer-links">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/herinirina-beranto-4b4932333" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="contact-direct">
+        <a href="mailto:herinirinaberanto@gmail.com">herinirinaberanto@gmail.com</a>
+        <button class="copy-btn" id="copyEmail" type="button">copy</button><br>
+        <a href="tel:+261342375859">+261 34 23 758 59</a> · Antananarivo, Madagascar
+      </p>
+    </div>
+    <form class="contact" id="contactForm" method="POST" action="https://formspree.io/f/xnpjywpw">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="language" value="en">
+        <input type="hidden" name="_subject" value="New message from beranto-seo.com (EN)">
+        <label>Name<input type="text" name="nom" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Project type
+        <select name="projet">
+          <option>SEO content writing</option>
+          <option>Technical audit</option>
+          <option>Editorial strategy</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p id="formStatus" role="status" style="font-size:0.9rem;color:#8FD6B8;margin:0;"></p>
+    </form>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Herinirina Beranto Rafalinjanahary · <a href="/mentions-legales" style="color:#C5CFCC" hreflang="fr">Legal notice (FR)</a> · <a href="/politique-de-confidentialite" style="color:#C5CFCC" hreflang="fr">Privacy (FR)</a></p>
+    <div class="badges"><span class="chip">Available for freelance work</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+var btn=document.getElementById('navToggle'),list=document.getElementById('navList');
+btn.addEventListener('click',function(){var open=list.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});
+list.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){list.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
+})();
+(function(){
+var c=document.getElementById('copyEmail');
+if(!c)return;
+c.addEventListener('click',function(){navigator.clipboard.writeText('herinirinaberanto@gmail.com').then(function(){var o=c.textContent;c.textContent='copied!';setTimeout(function(){c.textContent=o;},1800);});});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    st.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();st.textContent='Thank you, your message has been sent. I will reply within 24 hours.';}
+        else{st.textContent='Your message could not be sent. Please email me directly.';}
+      })
+      .catch(function(){st.textContent='Your message could not be sent. Please email me directly.';});
+  });
+})();
+</script>
+</body>
+</html>

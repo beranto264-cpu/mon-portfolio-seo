@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Case Studies | Herinirina Beranto Rafalinjanahary</title>
+<meta name="description" content="Two anonymised SEO case studies: fixing a canonical error that blocked indexing, and cleaning up Analytics data distorted by bot traffic.">
+<link rel="canonical" href="https://beranto-seo.com/en/case-studies">
+<link rel="alternate" hreflang="fr" href="https://beranto-seo.com/cas-clients">
+<link rel="alternate" hreflang="en" href="https://beranto-seo.com/en/case-studies">
+<link rel="alternate" hreflang="x-default" href="https://beranto-seo.com/cas-clients">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEO Case Studies | Herinirina Beranto Rafalinjanahary">
+<meta property="og:description" content="Two anonymised SEO case studies: fixing a canonical error that blocked indexing, and cleaning up Analytics data distorted by bot traffic.">
+<meta property="og:url" content="https://beranto-seo.com/en/case-studies">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://beranto-seo.com/images/ma-photo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEO Case Studies | Herinirina Beranto Rafalinjanahary">
+<meta name="twitter:description" content="Two anonymised SEO case studies: fixing a canonical error that blocked indexing, and cleaning up Analytics data distorted by bot traffic.">
+<meta name="twitter:image" content="https://beranto-seo.com/images/ma-photo.webp">
+
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+
+
+<style>
+:root{
+  --bg:#F5F6F3;--bg-card:#FFFFFF;--ink:#14212B;--ink-soft:#51636D;
+  --ink-faint:#66777F; /* foncé pour passer le contraste AA */
+  --accent:#1F7A5C;--accent-soft:#E4F1EA;--link:#1A56DB;--line:#DDE2DE;--radius:14px;
+  --display:'Space Grotesk',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;
+  --mono:'JetBrains Mono','Courier New',monospace;--maxw:1080px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;scroll-padding-top:80px;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{display:block;max-width:100%;}
+a{color:inherit;}
+h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-0.01em;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+.eyebrow{font-family:var(--mono);font-size:0.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;display:block;margin-bottom:12px;}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,246,243,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:0.85rem;font-weight:500;color:var(--ink);text-decoration:none;}
+.brand .dot{color:var(--accent);}
+.brand img{width:36px;height:36px;}
+.nav ul{list-style:none;display:flex;align-items:center;gap:26px;margin:0;padding:0;}
+a.navlink{text-decoration:none;font-size:0.9rem;color:var(--ink-soft);font-weight:500;transition:color .15s ease;}
+a.navlink:hover{color:var(--accent);}
+.nav-toggle{display:none;}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:0.92rem;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease;border:1px solid transparent;cursor:pointer;font-family:var(--body);}
+.btn-primary{background:var(--ink);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,33,43,0.18);}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);font-family:var(--mono);}
+.btn-ghost:hover{border-color:var(--ink);}
+.nav-cta{padding:9px 16px;font-size:0.85rem;}
+
+/* Hero */
+.hero{padding:76px 0 64px;}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,0.95fr);gap:56px;align-items:center;}
+.hero-copy h1{font-size:clamp(2.1rem,3.4vw,2.9rem);line-height:1.12;font-weight:700;margin-bottom:18px;overflow-wrap:break-word;}
+.lede{font-size:1.05rem;color:var(--ink-soft);max-width:46ch;margin-bottom:30px;}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+.browser-chrome{background:var(--bg-card);border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 24px 60px -20px rgba(20,33,43,0.22);overflow:hidden;}
+.chrome-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#EEF0EC;border-bottom:1px solid var(--line);}
+.chrome-dot{width:9px;height:9px;border-radius:50%;background:#D6DBD5;}
+.chrome-addr{flex:1;margin-left:8px;background:#fff;border-radius:6px;padding:6px 12px;font-family:var(--mono);font-size:0.72rem;color:var(--ink-faint);border:1px solid var(--line);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;}
+.search-box{padding:20px 20px 8px;}
+.search-field{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:100px;padding:11px 18px;font-size:0.94rem;background:#fff;}
+#typed-query::after{content:'';display:inline-block;width:1px;height:1em;background:var(--ink-faint);margin-left:2px;vertical-align:-2px;animation:blink 1s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.serp-result{padding:18px 22px 24px;}
+.serp-breadcrumb{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:0.74rem;color:var(--ink-soft);margin-bottom:6px;}
+.favicon{width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:0.62rem;font-weight:700;}
+.serp-title{font-weight:600;font-size:1.14rem;color:var(--link);margin-bottom:4px;}
+.serp-desc{font-size:0.92rem;color:var(--ink-soft);margin:8px 0 16px;}
+.serp-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{font-family:var(--mono);font-size:0.72rem;color:var(--ink);background:var(--accent-soft);border:1px solid #CFE6DA;padding:5px 11px;border-radius:100px;}
+
+/* Sections */
+section{padding:72px 0;}
+.alt{background:var(--bg-card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:640px;margin-bottom:44px;}
+.section-head h2{font-size:clamp(1.7rem,2.6vw,2.15rem);font-weight:700;margin-bottom:14px;line-height:1.18;}
+.section-head p{color:var(--ink-soft);}
+.more{display:inline-block;margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:var(--link);text-decoration:none;font-weight:500;}
+.more:hover{text-decoration:underline;}
+
+/* Profil */
+.profil-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:start;}
+.profil-text p{color:var(--ink-soft);font-size:1.03rem;margin-bottom:16px;}
+.profil-text strong{color:var(--ink);}
+.profil-side{display:flex;flex-direction:column;gap:22px;}
+.portrait{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 44px -22px rgba(20,33,43,0.28);aspect-ratio:4/5;}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:top center;}
+.portrait figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:linear-gradient(180deg,rgba(20,33,43,0),rgba(20,33,43,0.72));color:#fff;font-family:var(--mono);font-size:0.76rem;}
+.signals{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.signal{background:var(--bg-card);padding:20px;}
+.signal .num{font-family:var(--display);font-size:1.7rem;font-weight:700;color:var(--accent);display:block;margin-bottom:4px;}
+.signal .label{font-size:0.82rem;color:var(--ink-soft);}
+
+/* Cas clients */
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.case{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:border-color .15s ease;}
+.case:hover{border-color:var(--accent);}
+.case .tag{font-family:var(--mono);font-size:0.75rem;color:var(--accent);}
+.case h3{font-size:1.15rem;line-height:1.3;}
+.case p{color:var(--ink-soft);font-size:0.93rem;}
+.case .go{margin-top:auto;font-family:var(--mono);font-size:0.82rem;color:var(--link);font-weight:500;}
+.cta-band{margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--accent-soft);border:1px solid #CFE6DA;border-radius:var(--radius);padding:22px 26px;}
+.cta-band p{font-family:var(--display);font-weight:600;font-size:1.1rem;}
+
+/* Méthode */
+.method-item{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:26px 0;border-top:1px solid var(--line);}
+.method-item:last-child{border-bottom:1px solid var(--line);}
+.method-step{font-family:var(--mono);font-size:0.95rem;color:var(--ink-faint);padding-top:2px;}
+.method-item h3{font-size:1.08rem;font-weight:600;margin-bottom:6px;}
+.method-item p{color:var(--ink-soft);font-size:0.95rem;max-width:62ch;}
+
+/* Compétences */
+.tools-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+.tool-card{background:var(--bg-card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;}
+.tool-card.hl{border-color:var(--accent);background:var(--accent-soft);}
+.tool-name{font-family:var(--display);font-weight:600;font-size:1rem;margin-bottom:4px;}
+.tool-desc{font-size:0.86rem;color:var(--ink-soft);}
+.tools-note{margin-top:22px;font-family:var(--mono);font-size:0.8rem;color:var(--ink-faint);}
+
+/* Expérience */
+.timeline{position:relative;padding-left:28px;}
+.timeline::before{content:'';position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--line);}
+.tl-item{position:relative;padding-bottom:34px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-item::before{content:'';position:absolute;left:-28px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--bg-card);border:2px solid var(--accent);}
+.tl-dates{font-family:var(--mono);font-size:0.78rem;color:var(--accent);margin-bottom:6px;display:block;}
+.tl-item h3{font-size:1.05rem;font-weight:600;margin-bottom:6px;}
+.tl-item h3 span{font-weight:400;color:var(--ink-soft);}
+.tl-item p{color:var(--ink-soft);font-size:0.94rem;max-width:62ch;}
+
+/* Articles */
+.latest-list{display:flex;flex-direction:column;}
+.latest-list a{display:block;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--line);}
+.latest-list a:first-child{border-top:1px solid var(--line);}
+.latest-list .t{display:block;font-family:var(--display);font-weight:600;font-size:1.02rem;transition:color .15s ease;}
+.latest-list a:hover .t{color:var(--accent);}
+.latest-list .d{display:block;font-family:var(--mono);font-size:0.74rem;color:var(--ink-faint);margin-bottom:4px;}
+.latest-list .x{display:block;font-size:0.9rem;color:var(--ink-soft);margin-top:3px;max-width:70ch;}
+
+/* Footer */
+footer.site{background:var(--ink);color:#EDEFEC;padding:64px 0 32px;}
+.footer-head{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,0.12);}
+footer.site h2{color:#fff;font-size:clamp(1.6rem,2.4vw,2rem);margin-bottom:14px;}
+footer.site .lede{color:#AEBAB8;margin-bottom:22px;}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;}
+.footer-links .btn-ghost{border-color:rgba(255,255,255,0.25);color:#fff;}
+.contact-direct{margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:#AEBAB8;}
+.contact-direct a{color:#fff;text-decoration:none;}
+.contact-direct a:hover{color:#8FD6B8;}
+.copy-btn{background:none;border:none;color:#AEBAB8;font-family:var(--mono);font-size:0.75rem;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline;}
+form.contact{display:flex;flex-direction:column;gap:14px;}
+form.contact label{font-family:var(--mono);font-size:0.75rem;color:#AEBAB8;display:flex;flex-direction:column;gap:6px;}
+form.contact input,form.contact textarea,form.contact select{font:inherit;font-family:var(--body);font-size:0.95rem;color:#fff;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:8px;padding:11px 13px;}
+form.contact select option{color:#14212B;}
+form.contact textarea{min-height:110px;resize:vertical;}
+form.contact input:focus-visible,form.contact textarea:focus-visible,form.contact select:focus-visible{outline-color:#8FD6B8;}
+form.contact .btn-primary{background:#fff;color:var(--ink);align-self:flex-start;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:0.8rem;color:#9DAEA6;}
+.footer-bottom .chip{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#AEBAB8;}
+
+/* Responsive */
+@media (max-width:860px){
+  .hero-inner,.profil-grid,.footer-head,.cases{grid-template-columns:1fr;gap:36px;}
+  .cases{gap:16px;}
+  .nav ul{position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .25s ease;}
+  .nav ul.open{max-height:min(75vh,480px);overflow-y:auto;}
+  a.navlink{display:block;padding:14px 28px;border-top:1px solid var(--line);}
+  .nav-cta{margin:14px 28px;}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;font-size:1.1rem;color:var(--ink);}
+}
+@media (max-width:600px){
+  .tools-grid{grid-template-columns:1fr;}
+  .wrap{padding:0 20px;}
+  .hero{padding:52px 0 44px;}
+  section{padding:52px 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+
+/* Page cas clients */
+.page-hero{padding:64px 0 56px;}
+.page-hero h1{font-size:clamp(2rem,3.2vw,2.7rem);line-height:1.15;font-weight:700;margin-bottom:18px;}
+.page-hero .lede{max-width:58ch;margin-bottom:0;}
+.strip{display:flex;flex-wrap:wrap;gap:28px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line);}
+.strip .stat{display:flex;flex-direction:column;gap:2px;}
+.strip .num{font-family:var(--display);font-size:1.5rem;font-weight:700;color:var(--accent);}
+.strip .label{font-size:0.8rem;color:var(--ink-soft);}
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.case-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:32px;display:flex;flex-direction:column;gap:20px;}
+.case-card-head{display:flex;align-items:flex-start;gap:14px;}
+.case-icon{flex-shrink:0;width:44px;height:44px;border-radius:10px;background:var(--accent-soft);border:1px solid #CFE6DA;color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:0.72rem;font-weight:600;}
+.case-tag{font-family:var(--mono);font-size:0.74rem;color:var(--accent);display:block;margin-bottom:4px;}
+.case-card h3{font-size:1.18rem;font-weight:600;line-height:1.3;}
+.case-steps{position:relative;padding-left:30px;display:flex;flex-direction:column;gap:18px;}
+.case-steps::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:1px;background:var(--line);}
+.case-step{position:relative;}
+.case-step::before{content:'';position:absolute;left:-30px;top:3px;width:19px;height:19px;border-radius:50%;background:var(--bg-card);border:2px solid var(--line);}
+.step-label{font-family:var(--mono);font-size:0.74rem;color:var(--ink-faint);display:block;margin-bottom:4px;}
+.case-step p{font-size:0.92rem;color:var(--ink-soft);}
+.case-step.result::before{background:var(--accent);border-color:var(--accent);}
+.case-step.result .step-label{color:var(--accent);}
+.case-step.result p{background:var(--accent-soft);border:1px solid #CFE6DA;border-radius:10px;padding:12px 14px;color:var(--ink);}
+.case-tools{display:flex;flex-wrap:wrap;gap:8px;padding-top:18px;border-top:1px solid var(--line);}
+.case-note{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);font-family:var(--mono);font-size:0.82rem;color:var(--ink-faint);text-align:center;}
+.case-note a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;}
+@media (max-width:860px){.case-grid{grid-template-columns:1fr;}}
+@media (max-width:600px){.page-hero{padding:52px 0 44px;}.case-card{padding:24px;}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="/en/">
+      <img src="/images/Beranto-Logo-Vector.svg" alt="Herinirina Beranto, SEO logo" width="36" height="36">
+      <span>Beranto <span class="dot">.</span> seo</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navList">☰</button>
+    <ul id="navList">
+      <li><a class="navlink" href="/en/case-studies" aria-current="page" style="color:var(--accent);">Case studies</a></li>
+      <li><a class="navlink" href="/en/#methode">Process</a></li>
+      <li><a class="navlink" href="/en/blog/">Blog</a></li>
+      <li><a class="navlink" href="/en/about">About</a></li>
+      <li><a class="navlink" href="/cas-clients" hreflang="fr" lang="fr">FR</a></li>
+      <li><a class="btn btn-primary nav-cta" href="#contact">Contact me</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Case studies</span>
+      <h1>Real problems, solved.</h1>
+      <p class="lede">Two recent projects, anonymised to protect client confidentiality. Names are available on request, subject to a confidentiality agreement.</p>
+      <!-- Remplacez par des résultats chiffrés réels dès que vous les avez -->
+      <div class="strip">
+        <div class="stat"><span class="num">2</span><span class="label">detailed projects</span></div>
+        <div class="stat"><span class="num">3</span><span class="label">domains audited</span></div>
+        <div class="stat"><span class="num">EN · FR</span><span class="label">markets covered</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cas-clients" class="alt">
+    <div class="wrap">
+      <div class="case-grid">
+
+        <div class="case-card">
+          <div class="case-card-head">
+            <div class="case-icon">UK</div>
+            <div><span class="case-tag">B2B call centre · UK &amp; European market</span><h3>Unblocking indexing across an entire site</h3></div>
+          </div>
+          <div class="case-steps">
+            <div class="case-step"><span class="step-label">Problem</span><p>Despite quality content, much of the site remained invisible in search results, and organic traffic had stalled in the target English-speaking market.</p></div>
+            <div class="case-step"><span class="step-label">Diagnosis</span><p>A technical audit revealed a canonicalisation error in the site-wide settings. It was pointing the authority of many pages to a single generic URL and preventing them from being indexed properly.</p></div>
+            <div class="case-step"><span class="step-label">Action</span><p>I corrected the setting at source, then checked each page in its source code. In parallel, I wrote English SEO content to attract a qualified UK and European audience.</p></div>
+            <div class="case-step result"><span class="step-label">Result</span><p>The affected pages were reindexed and qualified organic traffic gradually recovered in the English-speaking market.</p></div>
+          </div>
+          <div class="case-tools"><span class="chip">Technical audit</span><span class="chip">Canonical tags</span><span class="chip">English SEO writing</span></div>
+        </div>
+
+        <div class="case-card">
+          <div class="case-card-head">
+            <div class="case-icon">FR/CA</div>
+            <div><span class="case-tag">Tech recruitment agency · France &amp; Canada</span><h3>Making the data reliable before optimising</h3></div>
+          </div>
+          <div class="case-steps">
+            <div class="case-step"><span class="step-label">Problem</span><p>Analytics metrics on both domains looked inconsistent, making it impossible to read SEO performance reliably in either market.</p></div>
+            <div class="case-step"><span class="step-label">Diagnosis</span><p>Investigating the anomalies in GA4 revealed an unusually high volume of bot traffic, distorting engagement rates and acquisition reports.</p></div>
+            <div class="case-step"><span class="step-label">Action</span><p>I set up Cloudflare protection to filter non-human traffic, then built a distinct content strategy for each domain to avoid cannibalisation between markets.</p></div>
+            <div class="case-step result"><span class="step-label">Result</span><p>Reliable data for accurate SEO decisions, and a clearer content architecture across the French and Canadian markets.</p></div>
+          </div>
+          <div class="case-tools"><span class="chip">GA4</span><span class="chip">Cloudflare</span><span class="chip">Multi-market strategy</span></div>
+        </div>
+
+      </div>
+      <p class="case-note">Working on a similar project? <a href="#contact">Let's talk</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="contact">
+  <div class="wrap">
+    <div class="footer-head">
+      <div>
+        <h2>Let's work together.</h2>
+        <p class="lede">An SEO content project, a technical audit or an editorial overhaul? Get in touch and I'll reply within 24 hours.</p>
+        <div class="footer-links">
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/herinirina-beranto-4b4932333" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <p class="contact-direct">
+          <a href="mailto:herinirinaberanto@gmail.com">herinirinaberanto@gmail.com</a>
+          <button class="copy-btn" id="copyEmail" type="button">copy</button><br>
+          <a href="tel:+261342375859">+261 34 23 758 59</a> · Antananarivo, Madagascar
+        </p>
+      </div>
+      <!-- Formulaire via Formspree : identifiant du formulaire -->
+      <form class="contact" id="contactForm" method="POST" action="https://formspree.io/f/xnpjywpw">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="language" value="en">
+        <input type="hidden" name="_subject" value="New message from beranto-seo.com (EN)">
+        <label>Name<input type="text" name="nom" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        <label>Project type
+          <select name="projet">
+            <option>SEO content writing</option>
+            <option>Technical audit</option>
+            <option>Editorial strategy</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p id="formStatus" role="status" style="font-size:0.9rem;color:#8FD6B8;margin:0;"></p>
+      </form>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Herinirina Beranto Rafalinjanahary · <a href="/mentions-legales" style="color:#C5CFCC" hreflang="fr">Legal notice (FR)</a> · <a href="/politique-de-confidentialite" style="color:#C5CFCC" hreflang="fr">Privacy (FR)</a></p>
+      <span class="chip">Available for freelance work</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('navToggle'),l=document.getElementById('navList');
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+  l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){l.classList.remove('open');b.setAttribute('aria-expanded','false');});});
+})();
+(function(){
+  var c=document.getElementById('copyEmail');
+  c.addEventListener('click',function(){
+    navigator.clipboard.writeText('herinirinaberanto@gmail.com').then(function(){
+      var o=c.textContent;c.textContent='copied!';setTimeout(function(){c.textContent=o;},1800);
+    });
+  });
+})();
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    st.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();st.textContent='Thank you, your message has been sent. I will reply within 24 hours.';}
+        else{st.textContent='Your message could not be sent. Please email me directly.';}
+      })
+      .catch(function(){st.textContent='Your message could not be sent. Please email me directly.';});
+  });
+})();
+</script>
+
+</body>
+</html>

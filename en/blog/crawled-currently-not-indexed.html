@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crawled, Currently Not Indexed: Causes and Fixes | Beranto</title>
+<meta name="description" content="Crawled, currently not indexed: what the status means, its common causes and a method to decide page by page what to improve, merge or remove.">
+<link rel="canonical" href="https://beranto-seo.com/en/blog/crawled-currently-not-indexed">
+<link rel="alternate" hreflang="fr" href="https://beranto-seo.com/blog/explore-actuellement-non-indexee">
+<link rel="alternate" hreflang="en" href="https://beranto-seo.com/en/blog/crawled-currently-not-indexed">
+<link rel="alternate" hreflang="x-default" href="https://beranto-seo.com/blog/explore-actuellement-non-indexee">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Crawled, Currently Not Indexed: Causes and Fixes | Beranto">
+<meta property="og:description" content="Crawled, currently not indexed: what the status means, its common causes and a method to decide page by page what to improve, merge or remove.">
+<meta property="og:url" content="https://beranto-seo.com/en/blog/crawled-currently-not-indexed">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://beranto-seo.com/images/portrait-redaction-explore-non-indexee.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Crawled, Currently Not Indexed: Causes and Fixes | Beranto">
+<meta name="twitter:description" content="Crawled, currently not indexed: what the status means, its common causes and a method to decide page by page what to improve, merge or remove.">
+<meta name="twitter:image" content="https://beranto-seo.com/images/portrait-redaction-explore-non-indexee.webp">
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+
+<style>
+:root{--bg:#F5F6F3;--bg-card:#FFFFFF;--ink:#14212B;--ink-soft:#51636D;--ink-faint:#66777F;--accent:#1F7A5C;--accent-soft:#E4F1EA;--link:#1A56DB;--line:#DDE2DE;--radius:14px;--display:'Space Grotesk', system-ui, sans-serif;--body:'Inter', system-ui, sans-serif;--mono:'JetBrains Mono', 'Courier New', monospace;--maxw:760px;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{display:block;max-width:100%;}
+a{color:var(--link);}
+h1,h2,h3{font-family:var(--display);letter-spacing:-0.01em;color:var(--ink);margin:0;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,246,243,0.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;}
+.nav .brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:0.85rem;font-weight:500;color:var(--ink);text-decoration:none;}
+.nav .brand .dot{color:var(--accent);}
+.nav .brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line);}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;}
+.nav a.navlink{text-decoration:none;font-size:0.88rem;color:var(--ink-soft);font-weight:500;transition:color .15s ease;}
+.nav a.navlink:hover{color:var(--accent);}
+.nav-toggle{display:none;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:0.92rem;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:1px solid transparent;}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);font-family:var(--mono);}
+.btn-ghost:hover{border-color:var(--ink);}
+.article-header{padding:56px 0 32px;}
+.breadcrumb{font-family:var(--mono);font-size:0.78rem;color:var(--ink-faint);margin-bottom:20px;text-decoration:none;display:inline-block;}
+.breadcrumb:hover{color:var(--accent);}
+.eyebrow{font-family:var(--mono);font-size:0.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;display:block;margin-bottom:14px;}
+.article-header h1{font-size:clamp(1.9rem, 3.4vw, 2.5rem);line-height:1.18;font-weight:700;margin-bottom:16px;}
+.meta{font-family:var(--mono);font-size:0.8rem;color:var(--ink-faint);}
+.author{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:0.92rem;color:var(--ink-soft);}
+.author a{color:var(--accent);font-weight:600;text-decoration:none;}
+.author a:hover{text-decoration:underline;}
+.hero-figure{margin:0 0 40px;}
+.hero-figure img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:var(--radius);display:block;}
+article.content{padding-bottom:64px;font-size:1.05rem;color:var(--ink);}
+article.content p{margin:0 0 22px;color:var(--ink-soft);}
+article.content h2{font-size:1.4rem;font-weight:700;margin:44px 0 16px;color:var(--ink);}
+article.content h3{font-size:1.15rem;font-weight:600;margin:32px 0 12px;color:var(--ink);}
+article.content ul,article.content ol{margin:0 0 22px;padding-left:22px;color:var(--ink-soft);}
+article.content li{margin-bottom:8px;}
+article.content strong{color:var(--ink);}
+article.content em{font-style:italic;}
+article.content code{font-family:var(--mono);font-size:0.9em;background:var(--accent-soft);padding:2px 6px;border-radius:4px;}
+.pull-quote{background:var(--ink);border-radius:var(--radius);padding:32px 34px;margin:36px 0;position:relative;overflow:hidden;}
+.pull-quote p{font-family:var(--display);font-size:1.15rem;font-weight:600;color:#fff;line-height:1.45;margin:0;}
+.tldr{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:var(--radius);padding:22px 26px;margin:0 0 32px;}
+article.content .tldr p{margin:0;color:var(--ink);}
+.author-box{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:44px 0 0;}
+article.content .author-box p{margin:0;font-size:0.95rem;}
+hr.rule{border:none;border-top:1px solid var(--line);margin:44px 0;}
+.article-footer{padding:32px 0 64px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.article-footer a{font-family:var(--mono);font-size:0.85rem;text-decoration:none;color:var(--accent);}
+footer.site{background:var(--ink);color:#EDEFEC;padding:64px 0 32px;}
+.footer-head{max-width:1080px;margin:0 auto;padding:0 28px 44px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;border-bottom:1px solid rgba(255,255,255,0.12);}
+footer.site h2{color:#fff;font-size:clamp(1.6rem, 2.4vw, 2rem);margin-bottom:14px;}
+footer.site .lede{color:#AEBAB8;font-size:1rem;max-width:44ch;}
+.copy-btn{background:none;border:none;color:#7F9188;font-family:var(--mono);font-size:0.72rem;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline;}
+.copy-btn:hover{color:#8FD6B8;}
+.footer-bottom{max-width:1080px;margin:0 auto;padding:26px 28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:0.8rem;color:#7F9188;}
+.footer-bottom .badges{display:flex;gap:8px;}
+.chip{font-family:var(--mono);font-size:0.72rem;color:var(--ink);background:var(--accent-soft);border:1px solid #CFE6DA;padding:5px 11px;border-radius:100px;}
+.footer-bottom .chip{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#AEBAB8;}
+@media (max-width:860px){
+.footer-head{grid-template-columns:1fr;}
+.nav ul{position:fixed;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow-y:auto;transition:max-height .25s ease;}
+.nav ul.open{max-height:min(70vh, 500px);}
+.nav ul li{width:100%;}
+.nav a.navlink{display:block;padding:14px 28px;border-top:1px solid var(--line);}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;}
+}
+@media (max-width:700px){
+.hero-figure img{max-height:280px;}
+.wrap{padding:0 20px;}
+.article-header{padding:48px 0 28px;}
+}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto;}
+*{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+.btn{font-family:var(--body);cursor:pointer;justify-content:center;}
+.btn-primary{background:var(--ink);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,33,43,0.18);}
+.nav ul{align-items:center;}
+.nav-cta{padding:9px 16px;font-size:0.85rem;}
+footer.site .lede{margin-bottom:22px;}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;}
+.footer-links .btn-ghost{border-color:rgba(255,255,255,0.25);color:#fff;}
+.contact-direct{margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:#AEBAB8;}
+.contact-direct a{color:#fff;text-decoration:none;}
+.contact-direct a:hover{color:#8FD6B8;}
+.copy-btn{color:#AEBAB8;font-size:0.75rem;}
+form.contact{display:flex;flex-direction:column;gap:14px;}
+form.contact label{font-family:var(--mono);font-size:0.75rem;color:#AEBAB8;display:flex;flex-direction:column;gap:6px;}
+form.contact input,form.contact textarea,form.contact select{font:inherit;font-family:var(--body);font-size:0.95rem;color:#fff;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:8px;padding:11px 13px;}
+form.contact select option{color:#14212B;}
+form.contact textarea{min-height:110px;resize:vertical;}
+form.contact .btn-primary{background:#fff;color:var(--ink);align-self:flex-start;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.footer-bottom p{color:#9DAEA6;}
+@media (max-width:860px){
+  .nav ul{position:absolute;top:100%;}
+  .nav-cta{margin:14px 28px;}
+  .nav-toggle{width:40px;height:40px;font-size:1.1rem;color:var(--ink);}
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Crawled, currently not indexed: causes, diagnosis and fixes",
+ "description": "Crawled, currently not indexed: what the status means, its common causes and a method to decide page by page what to improve, merge or remove.",
+ "image": "https://beranto-seo.com/images/portrait-redaction-explore-non-indexee.webp",
+ "mainEntityOfPage": "https://beranto-seo.com/en/blog/crawled-currently-not-indexed",
+ "datePublished": "2026-11-04",
+ "dateModified": "2026-11-04",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/en/about"
+ },
+ "publisher": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is \"Crawled - currently not indexed\" a Google penalty?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It is a status in the indexing report, not a manual action. Google crawled the page but has not added it to its index, for now. It may be indexed later."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should you request indexing several times?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Requesting indexing again for a page that has not changed does not change Google's decision. It is better to improve the page, strengthen its internal linking, then request indexing once."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference with \"Discovered - currently not indexed\"?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With \"Discovered\", Google knows the URL but has not crawled it yet. With \"Crawled\", it crawled it and decided not to index it. The first case relates more to crawling, the second to the page's perceived value."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many pages can have this status without a problem?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "There is no official threshold. Google does not index every URL on a site. What matters is that the pages you want to rank (articles, service pages, product pages) are not in this list."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can an already indexed page move to \"Crawled - currently not indexed\"?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. An indexed page can be removed from the index during a reassessment, for example after a content change, a canonical change or when Google judges another page more relevant."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="nav">
+<a class="brand" href="/en/">
+<img src="/images/Beranto-Logo-Vector.svg" alt="Herinirina Beranto, SEO logo" width="36" height="36" class="brand-logo">
+<span class="brand-text">Beranto <span class="dot">.</span> seo</span>
+</a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul id="navList">
+      <li><a class="navlink" href="/en/case-studies">Case studies</a></li>
+      <li><a class="navlink" href="/en/#methode">Process</a></li>
+      <li><a class="navlink" href="/en/blog/" aria-current="page" style="color:var(--accent);">Blog</a></li>
+      <li><a class="navlink" href="/en/about">About</a></li>
+      <li><a class="navlink" href="/blog/explore-actuellement-non-indexee" hreflang="fr" lang="fr">FR</a></li>
+      <li><a class="btn btn-primary nav-cta" href="#contact">Contact me</a></li>
+    </ul>
+</div>
+</header>
+<main>
+<div class="wrap article-header">
+<a class="breadcrumb" href="/en/blog/">← Back to the blog</a>
+<span class="eyebrow">Technical SEO</span>
+<h1>Crawled, currently not indexed: causes, diagnosis and fixes</h1>
+<span class="meta">4 November 2026 · Updated 4 November 2026 · 11 min read</span>
+<div class="author">Written by <a href="/en/about">Beranto</a>, SEO writer, over 7 years of experience · <a href="/en/blog/eeat">EEAT editorial conventions</a></div>
+</div>
+<div class="wrap">
+<figure class="hero-figure">
+<img src="/images/portrait-redaction-explore-non-indexee.webp" alt="Beranto at his desk, diagnosing pages that are crawled but not indexed" width="1200" height="440" fetchpriority="high">
+</figure>
+<article class="content">
+<p>Seeing <strong>"Crawled - currently not indexed"</strong> in Search Console feels like a failure. Google did visit the page, it read it, and it still decided not to show it in its results. No error message, no penalty, just an invisible page and a list of URLs that grows week after week.</p>
+<p>The instinct is to treat this status as a technical bug to fix in bulk. That is rarely the right angle. Most often it reflects <strong>Google's judgement on the page's value</strong>, and sometimes a specific technical problem you need to isolate. This article gives you the method to tell the difference, then decide page by page what to improve, merge or leave alone.</p>
+<div class="tldr"><p><strong>In short:</strong> "Crawled - currently not indexed" means Googlebot fetched the page but has not added it to the <strong>index</strong>, for now. It is not a penalty. The most frequent causes are <strong>thin or redundant content</strong>, a <strong>search intent already covered</strong> by another page, an inconsistent <strong>canonical</strong> and weak <strong>internal linking</strong>. The right method is to sort URLs by template, then decide page by page: improve, merge, noindex or leave.</p></div>
+<h2>What does "Crawled - currently not indexed" mean?</h2>
+<p>"Crawled - currently not indexed" is a <strong>status in the Page indexing report</strong> in Search Console. It shows that Google crawled the URL without adding it to its index. According to Google's official help, the page may be indexed later or never, and there is no point in resubmitting it for crawling.</p>
+<p>In practice, Googlebot met neither a <code>robots.txt</code> block nor a <code>noindex</code> tag. The page is accessible and has been read. It is the next step, the decision to index, that did not happen. So that this status is not confused with its neighbours, here are the three closest:</p>
+<ul><li><strong>Discovered - currently not indexed</strong>: Google knows the URL but has not crawled it yet. The blockage comes before the page is read.</li>
+<li><strong>Excluded by 'noindex' tag</strong>: you asked for the page not to be indexed.</li>
+<li><strong>Duplicate and canonical statuses</strong>: Google picked another URL as the reference version.</li></ul>
+<p>The distinction matters because the fixes differ. With "Discovered", you look at crawling and linking. With "Crawled", you look at the <strong>value of the page</strong> and its technical signals.</p>
+<h2>Where to find this status in Search Console</h2>
+<p>The status sits in the Page indexing report, in the section listing the reasons why pages are not indexed. Here is the path:</p>
+<ol><li>Open Search Console and select your property.</li>
+<li>In the left menu, click <strong>Indexing</strong>, then <strong>Pages</strong>.</li>
+<li>Scroll down to the "Why pages aren't indexed" table.</li>
+<li>Click the <strong>Crawled - currently not indexed</strong> row to display the affected URLs, then export the list.</li></ol>
+<p>One thing to keep in mind: the list shown is limited to 1,000 examples per reason. It therefore does not necessarily contain every affected URL, which is enough to spot trends but not for an exhaustive inventory on a large site.</p>
+<h2>Should you worry? Normal pages and problem pages</h2>
+<p>Not systematically. Google does not index every URL on a site and has never promised to. Some pages in "Crawled - currently not indexed" should not be indexed anyway, or are of no consequence.</p>
+<p>The useful question is therefore not "how many URLs?" but <strong>"which ones?"</strong>. A quick sort is enough:</p>
+<ul><li><strong>Pages of no consequence</strong>: pagination, sort or filter parameters, tag archives, old URLs. Seeing them in this list is often normal.</li>
+<li><strong>Strategic pages</strong>: blog posts, service pages, product pages, category pages. If one of them appears in this list, it is a signal to act on.</li></ul>
+<div class="pull-quote"><p>What matters is not the number of pages in "Crawled - currently not indexed", but whether your strategic pages are in that list.</p></div>
+<h2>The seven most frequent causes</h2>
+<p>Google does not publish the list of its indexing criteria. The causes below come from the official documentation and from what I observe in audits. They often overlap on a single page.</p>
+<h3>1. Thin or redundant content</h3>
+<p>Google's documentation says a page's quality must be sufficient to justify indexing. A page that rephrases what can be found everywhere, with no example, no data and no point of view, adds nothing unique to the index. This is where <a href="/en/blog/eeat"><strong>EEAT</strong></a> criteria (experience, expertise, authoritativeness, trust) become concrete: an identified author, sources, verifiable first-hand experience.</p>
+<h3>2. A search intent that is already covered</h3>
+<p>If your site, or Google's results, already cover the targeted <a href="/en/blog/search-intent"><strong>search intent</strong></a>, a similar new page has no reason to be indexed. On your own site, that is <a href="/en/blog/keyword-cannibalisation"><strong>keyword cannibalisation</strong></a>: two pages fight over the same query and Google keeps only one.</p>
+<h3>3. An inconsistent canonical tag</h3>
+<p>A page that declares another URL as canonical, or a canonical misconfigured across the site, can be crawled then set aside. In that case, the problem is not editorial. It is fixed at source, in the template or configuration. I detailed the mechanism in the article on <a href="/en/blog/canonical-tag-errors"><strong>canonical tag errors</strong></a>.</p>
+<h3>4. Internal linking that is too weak</h3>
+<p>An orphan page, or one linked only from pages that are themselves not indexed, sends a very weak importance signal. Google reads it but has no reason to consider it useful to the site. A well-built <a href="/en/blog/topic-clusters-internal-linking"><strong>topic cluster</strong></a> solves a large part of this problem, as this step-by-step <a href="/en/blog/topic-cluster-example"><strong>topic cluster example</strong></a> shows.</p>
+<h3>5. A recent site or little authority</h3>
+<p>On a young site, or one that publishes a lot in a short time, Google tests pages before trusting them. External signals count: <a href="/en/blog/natural-link-building"><strong>natural link building</strong></a> and consistent mentions help Google judge that the site deserves wider indexing.</p>
+<h3>6. Automatically generated pages</h3>
+<p>Filters, URL parameters, archives, internal search pages: these pages multiply without adding any content of their own. Google crawls them, then chooses not to index them. This is generally the simplest case to handle, because these URLs do not need to rank.</p>
+<h3>7. A recent migration or redesign</h3>
+<p>After a change of host, domain or URL structure, Google reassesses pages. Some temporarily fall into this status while redirects, canonicals and the sitemap are taken into account. The article on <a href="/en/blog/site-migration-seo"><strong>SEO migration</strong></a> details what protects your rankings.</p>
+<h2>How to diagnose a crawled but not indexed page</h2>
+<p>Rather than reading the list URL by URL, proceed in steps. This method avoids fixing at random:</p>
+<ol><li><strong>Export the list and sort it by URL template</strong>: blog, categories, parameters, pagination. Patterns show quickly.</li>
+<li><strong>Separate strategic pages from pages of no consequence</strong>, as seen above.</li>
+<li><strong>Inspect a strategic page with the URL Inspection tool</strong>: compare the declared canonical with the one Google chose, and note the last crawl date.</li>
+<li><strong>Check the sitemap and internal linking</strong>: is the page in it, and how many links point to it from indexed pages?</li>
+<li><strong>Reread the page as a reader</strong>: type the targeted query in Google and compare your page with the results already ranking. Does it bring something they do not?</li></ol>
+<p>The tool's live test confirms the page is accessible, but it does not predict whether Google will index it. Comparing with pages already ranking gives the most useful answer.</p>
+<h2>Fixes: deciding page by page</h2>
+<p>Once the cause is identified, four decisions cover almost every case:</p>
+<ul><li><strong>Improve the page</strong>: the right answer for a strategic page that is too thin. Add what others lack: a lived example, data, screenshots, an identified author, sources. It is the main lever when the blockage is editorial.</li>
+<li><strong>Merge and 301 redirect</strong>: when two pages compete, keep the stronger one, bring in whatever was unique in the other, then redirect the weak URL to it.</li>
+<li><strong>Set to noindex</strong>: for pages useful to visitors but with no SEO value (filters, internal pages). Careful: do not block these pages in <code>robots.txt</code> if you want them out of the index, because Google would then not see the <code>noindex</code> tag.</li>
+<li><strong>Delete or leave</strong>: an obsolete page with no value can be deleted with a relevant redirect. A page of no consequence can simply stay in the list.</li></ul>
+<p>Once the page is fixed, strengthen its <strong>internal linking</strong> from already indexed pages, check that it is in the sitemap, then request indexing <strong>once</strong> via the URL Inspection tool. This request guarantees nothing, but it tells Google the page has changed.</p>
+<div class="pull-quote"><p>Requesting indexing again for a page that has not changed is asking Google the same question and hoping for a different answer.</p></div>
+<h2>How long before you see an effect?</h2>
+<p>Google gives no timeframe. Generally allow several weeks after a substantial change, sometimes longer depending on how often the site is crawled. Track the page in Search Console rather than judging after a few days, and avoid editing it continuously during this period, because each change restarts the evaluation.</p>
+<h2>How I handle this status in an audit</h2>
+<p>In an audit, I never handle this status URL by URL. I start by grouping pages by template, then look first for technical causes (canonical, redirects, sitemap), because they are fixed once for dozens of pages. Only then do I look at editorial value page by page.</p>
+<p>This distinction matters. On a B2B call centre targeting Europe, a site-wide canonicalisation error was slowing indexing: the fix was technical, at source, and no rewriting would have solved the problem. Conversely, for a thin page, the solution is editorial. Knowing the difference avoids losing weeks fixing the wrong lever. You can find this type of situation in the <a href="/en/case-studies"><strong>SEO case studies</strong></a>.</p>
+<h2>Frequently asked questions about "Crawled - currently not indexed"</h2>
+<h3>Is "Crawled - currently not indexed" a Google penalty?</h3>
+<p>No. It is a status in the indexing report, not a manual action. Google crawled the page but has not added it to its index, for now. It may be indexed later.</p>
+<h3>Should you request indexing several times?</h3>
+<p>No. Requesting indexing again for a page that has not changed does not change Google's decision. It is better to improve the page, strengthen its internal linking, then request indexing once.</p>
+<h3>What is the difference with "Discovered - currently not indexed"?</h3>
+<p>With "Discovered", Google knows the URL but has not crawled it yet. With "Crawled", it crawled it and decided not to index it. The first case relates more to crawling, the second to the page's perceived value.</p>
+<h3>How many pages can have this status without a problem?</h3>
+<p>There is no official threshold. Google does not index every URL on a site. What matters is that the pages you want to rank (articles, service pages, product pages) are not in this list.</p>
+<h3>Can an already indexed page move to "Crawled - currently not indexed"?</h3>
+<p>Yes. An indexed page can be removed from the index during a reassessment, for example after a content change, a canonical change or when Google judges another page more relevant.</p>
+<hr class="rule">
+<h3>What to remember</h3>
+<p>"Crawled - currently not indexed" is neither a penalty nor necessarily a problem. It is a status that calls for a sort: which pages really matter, and why Google does not keep them. The answer is sometimes technical (canonical, redirects, sitemap), more often editorial (thin content, intent already covered, weak linking). Handle first what can be fixed in bulk, then decide page by page. To go further on how Google sees a content's value, the official documentation on <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">helpful content</a> and the help on the <a href="https://support.google.com/webmasters/answer/7440203" target="_blank" rel="noopener">Page indexing report</a> remain the two references to know.</p>
+<div class="author-box"><p><strong>About the author.</strong> Beranto is a freelance SEO (writing, technical SEO and editorial strategy) with over 7 years of experience. To see how these methods apply to real projects, see the <a href="/en/case-studies"><strong>SEO case studies</strong></a> or the <a href="/en/about">About</a> page.</p></div>
+</article>
+</div>
+<div class="wrap article-footer">
+<a href="/en/blog/">← All articles</a>
+<a href="#contact">Discuss an audit or a redesign →</a>
+</div>
+</main>
+<footer class="site" id="contact">
+  <div class="footer-head">
+    <div>
+      <h2>Let's work together.</h2>
+      <p class="lede">An SEO content project, a technical audit or an editorial overhaul? Get in touch and I'll reply within 24 hours.</p>
+      <div class="footer-links">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/herinirina-beranto-4b4932333" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="contact-direct">
+        <a href="mailto:herinirinaberanto@gmail.com">herinirinaberanto@gmail.com</a>
+        <button class="copy-btn" id="copyEmail" type="button">copy</button><br>
+        <a href="tel:+261342375859">+261 34 23 758 59</a> · Antananarivo, Madagascar
+      </p>
+    </div>
+    <form class="contact" id="contactForm" method="POST" action="https://formspree.io/f/xnpjywpw">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="language" value="en">
+        <input type="hidden" name="_subject" value="New message from beranto-seo.com (EN)">
+        <label>Name<input type="text" name="nom" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Project type
+        <select name="projet">
+          <option>SEO content writing</option>
+          <option>Technical audit</option>
+          <option>Editorial strategy</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p id="formStatus" role="status" style="font-size:0.9rem;color:#8FD6B8;margin:0;"></p>
+    </form>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Herinirina Beranto Rafalinjanahary · <a href="/mentions-legales" style="color:#C5CFCC" hreflang="fr">Legal notice (FR)</a> · <a href="/politique-de-confidentialite" style="color:#C5CFCC" hreflang="fr">Privacy (FR)</a></p>
+    <div class="badges"><span class="chip">Available for freelance work</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+var btn=document.getElementById('navToggle'),list=document.getElementById('navList');
+btn.addEventListener('click',function(){var open=list.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});
+list.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){list.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
+})();
+(function(){
+var c=document.getElementById('copyEmail');
+if(!c)return;
+c.addEventListener('click',function(){navigator.clipboard.writeText('herinirinaberanto@gmail.com').then(function(){var o=c.textContent;c.textContent='copied!';setTimeout(function(){c.textContent=o;},1800);});});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    st.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();st.textContent='Thank you, your message has been sent. I will reply within 24 hours.';}
+        else{st.textContent='Your message could not be sent. Please email me directly.';}
+      })
+      .catch(function(){st.textContent='Your message could not be sent. Please email me directly.';});
+  });
+})();
+</script>
+</body>
+</html>
