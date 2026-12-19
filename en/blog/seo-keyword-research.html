@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Keyword Research: A Step-by-Step Method | Beranto</title>
+<meta name="description" content="SEO keyword research: a 5-step method, how to find search volume per keyword, grouping by intent and rank tracking after publication.">
+<link rel="canonical" href="https://beranto-seo.com/en/blog/seo-keyword-research">
+<link rel="alternate" hreflang="fr" href="https://beranto-seo.com/blog/recherche-mots-cles-seo">
+<link rel="alternate" hreflang="en" href="https://beranto-seo.com/en/blog/seo-keyword-research">
+<link rel="alternate" hreflang="x-default" href="https://beranto-seo.com/blog/recherche-mots-cles-seo">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SEO Keyword Research: A Step-by-Step Method | Beranto">
+<meta property="og:description" content="SEO keyword research: a 5-step method, how to find search volume per keyword, grouping by intent and rank tracking after publication.">
+<meta property="og:url" content="https://beranto-seo.com/en/blog/seo-keyword-research">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://beranto-seo.com/images/recherche-mots-cles-seo.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEO Keyword Research: A Step-by-Step Method | Beranto">
+<meta name="twitter:description" content="SEO keyword research: a 5-step method, how to find search volume per keyword, grouping by intent and rank tracking after publication.">
+<meta name="twitter:image" content="https://beranto-seo.com/images/recherche-mots-cles-seo.webp">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "SEO keyword research: how to build your list before writing",
+ "description": "SEO keyword research: a 5-step method, how to find search volume per keyword, grouping by intent and rank tracking after publication.",
+ "image": "https://beranto-seo.com/images/recherche-mots-cles-seo.webp",
+ "mainEntityOfPage": "https://beranto-seo.com/en/blog/seo-keyword-research",
+ "datePublished": "2026-10-15",
+ "dateModified": "2026-12-11",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/en/about"
+ },
+ "publisher": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How many keywords should you target per page?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "One main keyword per page, with variations and related questions that answer the same intent. If a query calls for a different answer, it deserves its own page. This rule is what protects against cannibalisation."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between a keyword and search intent?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The keyword is the query typed by the user. Intent is the need hidden behind it: to understand, compare, buy, find a site. Two different keywords can share the same intent and belong on one page. One keyword can also hide two intents, hence the importance of reading the results page."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you do keyword research for free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Largely, yes. Autocomplete, the \"People also ask\" box, Google Trends and Search Console (for a site already live) are free. Figures for volumes generally need a tool: Keyword Planner requires a Google Ads account and shows wide ranges without active ad spend, and tools such as Semrush or Ahrefs are paid or freemium."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do you find a keyword's search volume for free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The simplest is Google Keyword Planner, available with a free Google Ads account: it shows monthly searches as ranges while no campaign is active. Ubersuggest and the free version of Semrush also give an estimated volume, with a limited number of searches per day. Google Trends compares interest in several phrasings, but without an absolute figure."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How often should you redo keyword research?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Before each new piece of content, then at regular intervals on existing pages, for example every quarter. Search Console keeps 16 months of performance data: enough to spot new queries, stagnating pages and seasonality."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can AI replace keyword research?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "An AI assistant helps brainstorm ideas, phrasings and groupings. It replaces neither reading the results page, nor your real Search Console data, nor a volume tool. Use it to widen the list, then check each query against measured sources."
+   }
+  }
+ ]
+}
+</script>
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+
+<style>
+:root{--bg:#F5F6F3;--bg-card:#FFFFFF;--ink:#14212B;--ink-soft:#51636D;--ink-faint:#66777F;--accent:#1F7A5C;--accent-soft:#E4F1EA;--link:#1A56DB;--line:#DDE2DE;--radius:14px;--display:'Space Grotesk', system-ui, sans-serif;--body:'Inter', system-ui, sans-serif;--mono:'JetBrains Mono', 'Courier New', monospace;--maxw:760px;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{display:block;max-width:100%;}
+a{color:var(--link);}
+h1,h2,h3{font-family:var(--display);letter-spacing:-0.01em;color:var(--ink);margin:0;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,246,243,0.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;}
+.nav .brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:0.85rem;font-weight:500;color:var(--ink);text-decoration:none;}
+.nav .brand .dot{color:var(--accent);}
+.nav .brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line);}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;}
+.nav a.navlink{text-decoration:none;font-size:0.88rem;color:var(--ink-soft);font-weight:500;transition:color .15s ease;}
+.nav a.navlink:hover{color:var(--accent);}
+.nav-toggle{display:none;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:0.92rem;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:1px solid transparent;}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);font-family:var(--mono);}
+.btn-ghost:hover{border-color:var(--ink);}
+.article-header{padding:56px 0 32px;}
+.breadcrumb{font-family:var(--mono);font-size:0.78rem;color:var(--ink-faint);margin-bottom:20px;text-decoration:none;display:inline-block;}
+.breadcrumb:hover{color:var(--accent);}
+.eyebrow{font-family:var(--mono);font-size:0.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;display:block;margin-bottom:14px;}
+.article-header h1{font-size:clamp(1.9rem, 3.4vw, 2.5rem);line-height:1.18;font-weight:700;margin-bottom:16px;}
+.meta{font-family:var(--mono);font-size:0.8rem;color:var(--ink-faint);}
+.author{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:0.92rem;color:var(--ink-soft);flex-wrap:wrap;}
+.author a{color:var(--accent);font-weight:600;text-decoration:none;}
+.author a:hover{text-decoration:underline;}
+.hero-figure{margin:0 0 40px;}
+.hero-figure img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);display:block;}
+.hero-figure figcaption{margin-top:10px;font-size:0.85rem;color:var(--ink-faint);}
+article.content{padding-bottom:64px;font-size:1.05rem;color:var(--ink);}
+article.content p{margin:0 0 22px;color:var(--ink-soft);}
+article.content h2{font-size:1.4rem;font-weight:700;margin:44px 0 16px;color:var(--ink);}
+article.content h3{font-size:1.15rem;font-weight:600;margin:32px 0 12px;color:var(--ink);}
+article.content ul,article.content ol{margin:0 0 22px;padding-left:22px;color:var(--ink-soft);}
+article.content li{margin-bottom:8px;}
+article.content strong{color:var(--ink);}
+article.content em{font-style:italic;}
+.pull-quote{background:var(--ink);border-radius:var(--radius);padding:32px 34px;margin:36px 0;position:relative;overflow:hidden;}
+.pull-quote p{font-family:var(--display);font-size:1.15rem;font-weight:600;color:#fff;line-height:1.45;margin:0;}
+.summary-box{background:var(--accent-soft);border:1px solid #CFE6DA;border-radius:var(--radius);padding:22px 26px;margin:0 0 36px;}
+.summary-box h2{font-size:1.05rem;margin:0 0 10px;}
+.summary-box ul{margin:0;padding-left:20px;}
+.summary-box li{margin-bottom:6px;color:var(--ink);}
+.table-scroll{overflow-x:auto;margin:0 0 26px;border:1px solid var(--line);border-radius:10px;background:var(--bg-card);}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:0.92rem;}
+.table-scroll th,.table-scroll td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-soft);}
+.table-scroll th{font-family:var(--display);color:var(--ink);background:var(--accent-soft);font-weight:600;}
+.table-scroll tr:last-child td{border-bottom:none;}
+.faq details{background:var(--bg-card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px;}
+.faq summary{cursor:pointer;font-family:var(--display);font-weight:600;color:var(--ink);font-size:1.02rem;}
+.faq details p{margin:12px 0 0;}
+hr.rule{border:none;border-top:1px solid var(--line);margin:44px 0;}
+.article-footer{padding:32px 0 64px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.article-footer a{font-family:var(--mono);font-size:0.85rem;text-decoration:none;color:var(--accent);}
+footer.site{background:var(--ink);color:#EDEFEC;padding:64px 0 32px;}
+.footer-head{max-width:1080px;margin:0 auto;padding:0 28px 44px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;border-bottom:1px solid rgba(255,255,255,0.12);}
+footer.site h2{color:#fff;font-size:clamp(1.6rem, 2.4vw, 2rem);margin-bottom:14px;}
+footer.site .lede{color:#AEBAB8;font-size:1rem;max-width:44ch;}
+.copy-btn{background:none;border:none;color:#7F9188;font-family:var(--mono);font-size:0.72rem;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline;}
+.copy-btn:hover{color:#8FD6B8;}
+.footer-bottom{max-width:1080px;margin:0 auto;padding:26px 28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:0.8rem;color:#7F9188;}
+.footer-bottom .badges{display:flex;gap:8px;}
+.chip{font-family:var(--mono);font-size:0.72rem;color:var(--ink);background:var(--accent-soft);border:1px solid #CFE6DA;padding:5px 11px;border-radius:100px;}
+.footer-bottom .chip{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#AEBAB8;}
+@media (max-width:860px){
+.footer-head{grid-template-columns:1fr;}
+.nav ul{position:fixed;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow-y:auto;transition:max-height .25s ease;}
+.nav ul.open{max-height:min(70vh, 500px);}
+.nav ul li{width:100%;}
+.nav a.navlink{display:block;padding:14px 28px;border-top:1px solid var(--line);}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;}
+}
+@media (max-width:700px){
+.wrap{padding:0 20px;}
+.article-header{padding:48px 0 28px;}
+.summary-box{padding:18px 20px;}
+}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto;}
+*{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+.btn{font-family:var(--body);cursor:pointer;justify-content:center;}
+.btn-primary{background:var(--ink);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,33,43,0.18);}
+.nav ul{align-items:center;}
+.nav-cta{padding:9px 16px;font-size:0.85rem;}
+footer.site .lede{margin-bottom:22px;}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;}
+.footer-links .btn-ghost{border-color:rgba(255,255,255,0.25);color:#fff;}
+.contact-direct{margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:#AEBAB8;}
+.contact-direct a{color:#fff;text-decoration:none;}
+.contact-direct a:hover{color:#8FD6B8;}
+.copy-btn{color:#AEBAB8;font-size:0.75rem;}
+form.contact{display:flex;flex-direction:column;gap:14px;}
+form.contact label{font-family:var(--mono);font-size:0.75rem;color:#AEBAB8;display:flex;flex-direction:column;gap:6px;}
+form.contact input,form.contact textarea,form.contact select{font:inherit;font-family:var(--body);font-size:0.95rem;color:#fff;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:8px;padding:11px 13px;}
+form.contact select option{color:#14212B;}
+form.contact textarea{min-height:110px;resize:vertical;}
+form.contact .btn-primary{background:#fff;color:var(--ink);align-self:flex-start;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.footer-bottom p{color:#9DAEA6;}
+@media (max-width:860px){
+  .nav ul{position:absolute;top:100%;}
+  .nav-cta{margin:14px 28px;}
+  .nav-toggle{width:40px;height:40px;font-size:1.1rem;color:var(--ink);}
+}
+</style>
+</head>
+<body>
+<header class="site">
+<div class="nav">
+<a class="brand" href="/en/">
+<img src="/images/Beranto-Logo-Vector.svg" alt="Herinirina Beranto, SEO logo" width="36" height="36" class="brand-logo">
+<span class="brand-text">Beranto <span class="dot">.</span> seo</span>
+</a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul id="navList">
+      <li><a class="navlink" href="/en/case-studies">Case studies</a></li>
+      <li><a class="navlink" href="/en/#methode">Process</a></li>
+      <li><a class="navlink" href="/en/blog/" aria-current="page" style="color:var(--accent);">Blog</a></li>
+      <li><a class="navlink" href="/en/about">About</a></li>
+      <li><a class="navlink" href="/blog/recherche-mots-cles-seo" hreflang="fr" lang="fr">FR</a></li>
+      <li><a class="btn btn-primary nav-cta" href="#contact">Contact me</a></li>
+    </ul>
+</div>
+</header>
+<main>
+<div class="wrap article-header">
+<a class="breadcrumb" href="/en/blog/">← Back to the blog</a>
+<span class="eyebrow">Editorial strategy</span>
+<h1>SEO keyword research: how to build your list before writing</h1>
+<span class="meta">Updated 11 December 2026 · 15 min read</span>
+<div class="author">Written by <a href="/en/about">Beranto</a>, freelance web writer and SEO strategist</div>
+</div>
+<div class="wrap">
+<article class="content">
+<p><strong>SEO keyword research</strong> means identifying the queries your audience types into search engines, understanding the intent behind each one, then deciding which page will answer which query. It happens before writing, in five steps: start from your topic, expand the list, read the results page, group by intent, prioritise.</p>
+<p>It is the starting point of a <a href="/en/blog/topic-clusters-internal-linking"><strong>topic cluster</strong></a>: you cannot rank intents you have not listed yet. It is also the best protection against <a href="/en/blog/keyword-cannibalisation"><strong>keyword cannibalisation</strong></a>, which almost always comes from a badly grouped keyword list.</p>
+<div class="summary-box"><h2>The 30-second summary</h2><ul>
+<li>The <strong>keyword</strong> is the query typed; the <strong>intent</strong> is the reason the user types it. Intent decides what content to write.</li>
+<li>Five steps: <strong>topic and vocabulary, expansion, reading the results page, grouping by intent, prioritisation</strong>.</li>
+<li>One page targets <strong>one main intent</strong> and one main keyword, with semantic variations.</li>
+<li>A keyword's <strong>search volume</strong> is found in a tool such as Keyword Planner or Semrush: it is an <strong>estimate</strong>, an order of magnitude, never a promise of traffic.</li>
+<li><strong>Search Console</strong> is the only source that gives real data for your own site.</li>
+<li>After publishing, <strong>track your rankings</strong> every month and rework pages close to page one first.</li></ul></div>
+<figure class="hero-figure"><img src="/images/recherche-mots-cles-seo.webp" alt="A desk with a computer showing search results and a notebook with a keyword mind map drawn with coloured sticky notes" width="1536" height="1024" fetchpriority="high"><figcaption>Keyword research often starts on paper: one central idea, then the questions that follow from it.</figcaption></figure>
+<h2>What is SEO keyword research, and why do it before writing?</h2>
+<p>In SEO, a <strong>keyword</strong> is a query, a word or phrase, typed or spoken by a user. Keyword research does three things: it shows what your audience really searches for, in their own words; it shows what type of content each query expects; and it stops you writing two pages for the same demand.</p>
+<p>Without this step, you write about what you know, in industry vocabulary, and find out later that nobody types those terms. With it, the article starts from observable data. Google reminds us in its documentation that SEO measures help when they apply to content made for people first, not for search engines (<a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">Creating helpful, reliable, people-first content</a>). Keyword research is not about stuffing: it is a way of listening to demand.</p>
+<h2>What are the 4 types of search intent?</h2>
+<p><strong>Search intent</strong> is the need behind the query. Four families are generally distinguished, detailed in my article on <a href="/en/blog/search-intent"><strong>search intent in SEO</strong></a>.</p>
+<div class="table-scroll"><table><thead><tr><th>Intent</th><th>What the user wants</th><th>Example query</th><th>Suitable content</th></tr></thead><tbody>
+<tr><td>Informational</td><td>To understand, to learn</td><td>"what is long tail keyword"</td><td>Guide, definition, explainer article</td></tr>
+<tr><td>Navigational</td><td>To reach a specific site or tool</td><td>"google search console"</td><td>Home page or the tool's own page</td></tr>
+<tr><td>Commercial</td><td>To compare before choosing</td><td>"best keyword research tool"</td><td>Comparison, review, buying guide</td></tr>
+<tr><td>Transactional</td><td>To buy, sign up, get in touch</td><td>"ahrefs pricing"</td><td>Service page, product page, contact page</td></tr></tbody></table></div>
+<p>One query can mix two intents. That is why step 3 of the method below, reading the results page, is essential.</p>
+<h2>How do you do SEO keyword research in 5 steps?</h2>
+<h3>1. Start from your topic and your readers' vocabulary</h3>
+<p>Write down five to ten starting terms, the "seed keywords": your activity, the problems you solve, the questions customers ask in meetings, by email or in reviews. Customers' vocabulary often differs from professionals', and theirs is what gets typed in the search bar.</p>
+<h3>2. Expand the list with free sources, then a tool</h3>
+<ul><li><strong>Google autocomplete</strong>: type a starting term and note the suggestions.</li>
+<li><strong>The "People also ask" box</strong> and related searches at the bottom of the page: these are real phrasings.</li>
+<li><strong><a href="https://search.google.com/search-console" target="_blank" rel="noopener">Search Console</a></strong>, if your site already exists: the queries you appear for, especially those with many impressions but few clicks.</li>
+<li><strong>Google Trends</strong> to compare two phrasings and spot seasonality.</li>
+<li><strong>A keyword tool</strong> (Semrush, Ahrefs, Ubersuggest, Keyword Planner) to estimate volume and difficulty.</li></ul>
+<p>Aim for several dozen raw queries per topic. Sorting comes afterwards.</p>
+<h3>3. Read the results page to confirm intent</h3>
+<p>This is the step most often skipped. Type the query and look at the top ten results: guides or product pages? Comparisons or definitions? Forums? Are there featured snippets, related questions, an AI-generated overview? The results page shows what Google considers the best answer to that query.</p>
+<p>If all ten results are comparisons and you are preparing a theory guide, you are aiming at the wrong target. Intent is read in the results, not in the keyword itself.</p>
+<h3>4. Group keywords by intent</h3>
+<p>Two queries belong on the same page when they receive the same type of answer. The practical test: compare their results pages. If they overlap heavily, one page is enough. If not, they are two pages. Let us take the subject of my <a href="/en/blog/topic-cluster-example"><strong>topic cluster example</strong></a>, mountain hiking:</p>
+<div class="table-scroll"><table><thead><tr><th>Raw queries</th><th>Intent</th><th>Target page</th></tr></thead><tbody>
+<tr><td>"mountain hiking gear", "what to pack for a hike", "hiking equipment list"</td><td>Informational: getting equipped</td><td>One article, "Essential gear". One main keyword, the others as variations</td></tr>
+<tr><td>"sleeping in mountain huts", "mountain bivouac rules"</td><td>Informational: finding accommodation</td><td>One article, "Where to sleep in the mountains"</td></tr>
+<tr><td>"best hiking boots"</td><td>Commercial: comparing</td><td>A separate comparison: the expected results page is not the one for general gear</td></tr>
+<tr><td>"book a mountain hut"</td><td>Transactional: booking</td><td>No dedicated article unless you offer the service. Otherwise, a link from "Where to sleep in the mountains"</td></tr></tbody></table></div>
+<p>This table is a teaching example: check the real results pages before deciding.</p>
+<h3>5. Prioritise with a simple grid</h3>
+<p>Rank the groups using four criteria: <strong>estimated volume</strong>, <strong>difficulty</strong> (the competition in place), <strong>value to your business</strong> and your ability to bring <strong>real experience or expertise</strong> to the topic. Start with queries that are both useful to your business and within reach. A new site progresses faster on a specific query than on a generic term held by big sites.</p>
+<p>A minimal tracking table is enough:</p>
+<div class="table-scroll"><table><thead><tr><th>Main keyword</th><th>Intent</th><th>Estimated volume</th><th>Difficulty</th><th>Value (1 to 3)</th><th>Target page</th><th>Status</th></tr></thead><tbody>
+<tr><td>mountain hiking gear</td><td>Informational</td><td>to check in your tool</td><td>to check in your tool</td><td>3</td><td>Article "Essential gear"</td><td>To write</td></tr></tbody></table></div>
+<div class="pull-quote"><p>A keyword without a target page is an idea. A page without a main keyword is a gamble.</p></div>
+<h2>Which tools should you use for keyword research?</h2>
+<p>No single tool is enough. Cross at least two sources: one that shows what users type, and one that shows what your site already earns.</p>
+<div class="table-scroll"><table><thead><tr><th>Source</th><th>What it provides</th><th>Limit to know</th></tr></thead><tbody>
+<tr><td>Autocomplete, "People also ask"</td><td>Real phrasings, free</td><td>No volume figures</td></tr>
+<tr><td>Google Search Console</td><td>Your real queries: impressions, clicks, average position, over 16 months</td><td>Only queries your site already appears for. Google hides some rare queries</td></tr>
+<tr><td>Google Trends</td><td>Comparison of phrasings, seasonality</td><td>Relative indexes, not absolute volumes</td></tr>
+<tr><td>Google Keyword Planner</td><td>Data from Google, available with a Google Ads account</td><td>Without active ad spend, volumes show as wide ranges</td></tr>
+<tr><td>Semrush, Ahrefs, Ubersuggest</td><td>Estimated volumes, difficulty, competitor analysis</td><td>Estimates specific to each tool. Difficulty is not comparable between tools. Partly paid plans</td></tr></tbody></table></div>
+<h2>SEO or SEA keyword research: what is the difference?</h2>
+<p><strong>SEM</strong> (search engine marketing) covers, in its most common sense, all marketing levers on search engines: <strong>SEO</strong>, which works on organic rankings, and <strong>SEA</strong> (search engine advertising, also called PPC), paid advertising such as Google Ads. Both start from queries, but not for the same reason.</p>
+<div class="table-scroll"><table><thead><tr><th>Criterion</th><th>SEO</th><th>SEA</th></tr></thead><tbody>
+<tr><td>Role of the keyword</td><td>To rank a page in organic results</td><td>To trigger an ad</td></tr>
+<tr><td>Unit of work</td><td>One page for one intent</td><td>One ad group for a set of keywords, with match types</td></tr>
+<tr><td>Cost</td><td>No cost per click, but production time</td><td>A cost per click, paid on every visit</td></tr>
+<tr><td>Timing</td><td>Several weeks, often several months</td><td>As soon as the campaign launches</td></tr>
+<tr><td>Real data</td><td>Search Console: queries, impressions, clicks, position</td><td>Google Ads: search terms report</td></tr></tbody></table></div>
+<p>Tools such as Keyword Planner or Semrush serve both uses. Campaign data can also feed your SEO list: the Google Ads <strong>search terms report</strong> shows the real queries that triggered your ads. Be careful, though: a query that converts in advertising does not necessarily call for an article. Always check the results page before creating a page for it.</p>
+<h2>How do you find a keyword's search volume?</h2>
+<p>A <strong>keyword's search volume</strong> is the average number of times per month a query is entered in a search engine, for a given country and language. To find it, use a keyword tool: <strong>Google Keyword Planner</strong>, free with a Google Ads account, or a tool such as <strong>Semrush</strong>, <strong>Ahrefs</strong> or <strong>Ubersuggest</strong>, which show a monthly estimate.</p>
+<h3>Where can you find a keyword's search volume?</h3>
+<ol><li><strong>Google Keyword Planner</strong>: in Google Ads, open the keyword planner and choose the option that gives search volumes and forecasts. Paste your list, then set the country and language. Without an active campaign, figures appear as ranges, for example 100 to 1,000 searches per month.</li>
+<li><strong>Semrush, Ahrefs or Ubersuggest</strong>: enter the query in the keyword analysis tool, choosing the right country database. You get a precise monthly figure, but calculated by the tool with its own method.</li>
+<li><strong>Search Console</strong>: it gives no volume, but the <strong>impressions</strong> of a query your page ranks well for give a good idea of real demand in your market.</li>
+<li><strong>Google Trends</strong>: it compares the relative interest of several phrasings on a scale of 0 to 100. It is useful for choosing between two variants, not for putting a figure on volume.</li></ol>
+<p>For a full list, prefer bulk import: Keyword Planner and most tools accept an entire list. You then collect the <strong>search volume per keyword</strong> in one go, straight into your prioritisation table.</p>
+<h3>How do you read a search volume without being misled?</h3>
+<p>Volume helps compare topics with each other, but it must be read carefully.</p>
+<ul><li><strong>A volume is an estimate.</strong> Two tools rarely show the same figure for the same query. Compare orders of magnitude.</li>
+<li><strong>Phrasing variants are counted differently by different tools.</strong> "SEO keyword research" and "keyword research for SEO" usually express the same demand, but some tools group them and others separate them. Choose the most searched phrasing for the title, H1 and URL, and use the other naturally in the text. That is the choice made for this article.</li>
+<li><strong>A low volume does not mean "uninteresting".</strong> A precise, little-searched query can convert better than a heavily searched generic term.</li>
+<li><strong>Volume and visits are not equivalent.</strong> How the results page is displayed (snippets, AI overviews, ads) affects how many clicks a ranking earns.</li>
+<li><strong>Seasonality skews averages.</strong> Check the twelve-month trend in Google Trends or your tool.</li></ul>
+<h2>Keyword research and AI search: what changes?</h2>
+<p>Users phrase longer, more conversational questions, including to AI assistants. Three practical consequences for your list:</p>
+<ul><li><strong>List questions, not just keywords.</strong> Each section heading can reuse a real question, with the direct answer in the first two sentences.</li>
+<li><strong>Rely on observable data.</strong> Volume data on questions put to AI assistants remains less reliable than for classic search. Search Console, your customers' questions and "People also ask" are safer sources.</li>
+<li><strong>Bet on unique content.</strong> For its AI experiences, Google recommends focusing on original content that is useful to visitors (<a href="https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search" target="_blank" rel="noopener">Google Search Central post on AI experiences</a>).</li></ul>
+<p>No method guarantees being cited by an AI. To go further, read my article on <a href="/en/blog/ai-search-optimisation-geo-aeo"><strong>AI search optimisation (GEO and AEO)</strong></a>.</p>
+<h2>What mistakes should you avoid in keyword research?</h2>
+<ul><li><strong>Choosing on volume alone.</strong> A heavily searched keyword whose intent does not match your page will not bring the right audience.</li>
+<li><strong>Ignoring the results page.</strong> It alone reveals the type of content expected.</li>
+<li><strong>Aiming at too general a term with a new site.</strong> Start from more precise queries, then broaden.</li>
+<li><strong>Creating one page per variant.</strong> "SEO keyword research" and "keyword research for SEO" call for the same page. Two pages would compete: that is the keyword cannibalisation mentioned in the introduction.</li>
+<li><strong>Forgetting your customers' vocabulary.</strong> Their questions are worth more than any tool-generated list.</li>
+<li><strong>Repeating the keyword mechanically.</strong> Write for the person reading, with natural variations and precise answers.</li>
+<li><strong>Never returning to your list.</strong> Queries evolve: review your pages regularly with Search Console.</li></ul>
+<h2>How do you track keyword rankings after publishing?</h2>
+<p><strong>Keyword tracking</strong>, also called rank tracking, means regularly checking where your page appears for each target query, and whether it is gaining impressions and clicks. Two sources complement each other.</p>
+<ul><li><strong>Search Console</strong>: in Performance, filter by "Page" on the URL concerned, then open the Queries tab. You see real queries, impressions, clicks and average position. It is free and reliable, but limited to queries you already appear for.</li>
+<li><strong>A rank tracking tool</strong> (Semrush Position Tracking or Ahrefs Rank Tracker, for example): you choose the keywords to monitor, including ones you do not yet appear for. Positions vary by country, device and personalisation: follow a trend, not an isolated figure.</li></ul>
+<h3>Set up keyword tracking in 3 steps</h3>
+<ol><li><strong>Reuse your prioritisation table</strong>: for each published page, keep the main keyword and two or three variants to monitor.</li>
+<li><strong>Record each month</strong> the average position, impressions and clicks. In Search Console, the "Compare" mode puts two periods side by side and shows gains and losses directly.</li>
+<li><strong>Note the date of each change</strong> (title, subheadings, added section, links). Without this marker, you cannot know which action moved a ranking.</li></ol>
+<p>For a new site, a monthly check is enough. During the first months, average position is often very low and impressions irregular: this is common while Google evaluates the site, not a failure. A sudden rise in impressions, even without clicks, is often the first sign that a page is starting to be recognised for its topic.</p>
+<p>In practice, a page reaching <strong>positions 8 to 20</strong> for a query is the first to rework: subheadings aligned with the query, a more direct answer at the start of each section, internal links from other pages. If it still stagnates, a few <a href="/en/blog/natural-link-building"><strong>natural backlinks</strong></a> from sites in your field can make the difference.</p>
+<h2>From keyword to topic cluster: where to go next?</h2>
+<p>Once your list is grouped by intent, you have the material for your cluster: each group becomes a cluster page, and the broadest query becomes the pillar page. The logic is that of <a href="/en/blog/topic-clusters-internal-linking"><strong>topic clusters and internal linking</strong></a>, applied step by step in the mountain hiking example.</p>
+<p>For each page, also ask yourself what experience and evidence you can bring: that is what <a href="/en/blog/eeat"><strong>EEAT</strong></a> checks. A well-chosen keyword does not make up for content without substance.</p>
+<h2>What I see in audits</h2>
+<p>On a tech recruitment agency's site, a generic pillar page was cannibalising three more specific satellite pages. The fix was to reorganise the links and clarify each page's intent, not to produce extra content. It is the clearest illustration of what this step prevents: when intents are not separated before writing, you end up untangling them afterwards.</p>
+<p>If you lack time to do this step in-house, I explain in another article how to <a href="/en/blog/seo-outsourcing-madagascar"><strong>outsource your SEO to Madagascar</strong></a> and what to check before handing over your keyword research.</p>
+<p>Transparency: the mountain hiking queries are teaching examples, not a client's data. Volumes and difficulty should be checked in your own tool, for your language and country.</p>
+<hr class="rule">
+<h2>Frequently asked questions about SEO keyword research</h2>
+<div class="faq">
+<details><summary>How many keywords should you target per page?</summary><p>One main keyword per page, with variations and related questions that answer the same intent. If a query calls for a different answer, it deserves its own page. This rule is what protects against cannibalisation.</p></details>
+<details><summary>What is the difference between a keyword and search intent?</summary><p>The keyword is the query typed by the user. Intent is the need hidden behind it: to understand, compare, buy, find a site. Two different keywords can share the same intent and belong on one page. One keyword can also hide two intents, hence the importance of reading the results page.</p></details>
+<details><summary>Can you do keyword research for free?</summary><p>Largely, yes. Autocomplete, the "People also ask" box, Google Trends and Search Console (for a site already live) are free. Figures for volumes generally need a tool: Keyword Planner requires a Google Ads account and shows wide ranges without active ad spend, and tools such as Semrush or Ahrefs are paid or freemium.</p></details>
+<details><summary>How do you find a keyword's search volume for free?</summary><p>The simplest is Google Keyword Planner, available with a free Google Ads account: it shows monthly searches as ranges while no campaign is active. Ubersuggest and the free version of Semrush also give an estimated volume, with a limited number of searches per day. Google Trends compares interest in several phrasings, but without an absolute figure.</p></details>
+<details><summary>How often should you redo keyword research?</summary><p>Before each new piece of content, then at regular intervals on existing pages, for example every quarter. Search Console keeps 16 months of performance data: enough to spot new queries, stagnating pages and seasonality.</p></details>
+<details><summary>Can AI replace keyword research?</summary><p>An AI assistant helps brainstorm ideas, phrasings and groupings. It replaces neither reading the results page, nor your real Search Console data, nor a volume tool. Use it to widen the list, then check each query against measured sources.</p></details></div>
+<h2>Key takeaways</h2>
+<p>Good keyword research does not produce a long list but a plan: each page has one main intent, one main keyword and its place in the site structure. Start from your readers' vocabulary, check intent on the results page, group before writing, then prioritise by value to your business and track rankings after publishing. Figures guide, they do not decide.</p>
+<div class="summary-box"><h2>Method and sources</h2><ul>
+<li>Last updated: 11 December 2026.</li>
+<li>Sources: Google Search Central documentation on people-first content, Google Search Central post on AI experiences (2025) and Search Console data.</li>
+<li>The example queries are teaching examples. Check volumes and results pages in your own tool before any decision.</li></ul></div>
+</article>
+</div>
+<div class="wrap article-footer">
+<a href="/en/blog/">← All articles</a>
+<a href="#contact">Discuss an audit or a redesign →</a>
+</div>
+</main>
+<footer class="site" id="contact">
+  <div class="footer-head">
+    <div>
+      <h2>Let's work together.</h2>
+      <p class="lede">An SEO content project, a technical audit or an editorial overhaul? Get in touch and I'll reply within 24 hours.</p>
+      <div class="footer-links">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/herinirina-beranto-4b4932333" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="contact-direct">
+        <a href="mailto:herinirinaberanto@gmail.com">herinirinaberanto@gmail.com</a>
+        <button class="copy-btn" id="copyEmail" type="button">copy</button><br>
+        <a href="tel:+261342375859">+261 34 23 758 59</a> · Antananarivo, Madagascar
+      </p>
+    </div>
+    <form class="contact" id="contactForm" method="POST" action="https://formspree.io/f/xnpjywpw">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="language" value="en">
+        <input type="hidden" name="_subject" value="New message from beranto-seo.com (EN)">
+        <label>Name<input type="text" name="nom" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Project type
+        <select name="projet">
+          <option>SEO content writing</option>
+          <option>Technical audit</option>
+          <option>Editorial strategy</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p id="formStatus" role="status" style="font-size:0.9rem;color:#8FD6B8;margin:0;"></p>
+    </form>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Herinirina Beranto Rafalinjanahary · <a href="/mentions-legales" style="color:#C5CFCC" hreflang="fr">Legal notice (FR)</a> · <a href="/politique-de-confidentialite" style="color:#C5CFCC" hreflang="fr">Privacy (FR)</a></p>
+    <div class="badges"><span class="chip">Available for freelance work</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+var btn=document.getElementById('navToggle'),list=document.getElementById('navList');
+btn.addEventListener('click',function(){var open=list.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});
+list.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){list.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
+})();
+(function(){
+var c=document.getElementById('copyEmail');
+if(!c)return;
+c.addEventListener('click',function(){navigator.clipboard.writeText('herinirinaberanto@gmail.com').then(function(){var o=c.textContent;c.textContent='copied!';setTimeout(function(){c.textContent=o;},1800);});});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    st.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();st.textContent='Thank you, your message has been sent. I will reply within 24 hours.';}
+        else{st.textContent='Your message could not be sent. Please email me directly.';}
+      })
+      .catch(function(){st.textContent='Your message could not be sent. Please email me directly.';});
+  });
+})();
+</script>
+</body>
+</html>

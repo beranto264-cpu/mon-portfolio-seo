@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technical SEO Audit: 15-Point Checklist | Beranto</title>
+<meta name="description" content="Technical SEO audit: 15 points to check before a redesign or site launch (indexing, robots, crawl, performance), with tools and priorities.">
+<link rel="canonical" href="https://beranto-seo.com/en/blog/technical-seo-audit">
+<link rel="alternate" hreflang="fr" href="https://beranto-seo.com/blog/audit-seo-technique">
+<link rel="alternate" hreflang="en" href="https://beranto-seo.com/en/blog/technical-seo-audit">
+<link rel="alternate" hreflang="x-default" href="https://beranto-seo.com/blog/audit-seo-technique">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Technical SEO Audit: 15-Point Checklist | Beranto">
+<meta property="og:description" content="Technical SEO audit: 15 points to check before a redesign or site launch (indexing, robots, crawl, performance), with tools and priorities.">
+<meta property="og:url" content="https://beranto-seo.com/en/blog/technical-seo-audit">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://beranto-seo.com/images/portrait-redaction-audit-seo-technique.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Technical SEO Audit: 15-Point Checklist | Beranto">
+<meta name="twitter:description" content="Technical SEO audit: 15 points to check before a redesign or site launch (indexing, robots, crawl, performance), with tools and priorities.">
+<meta name="twitter:image" content="https://beranto-seo.com/images/portrait-redaction-audit-seo-technique.webp">
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+
+<style>
+:root{--bg:#F5F6F3;--bg-card:#FFFFFF;--ink:#14212B;--ink-soft:#51636D;--ink-faint:#66777F;--accent:#1F7A5C;--accent-soft:#E4F1EA;--link:#1A56DB;--line:#DDE2DE;--radius:14px;--display:'Space Grotesk', system-ui, sans-serif;--body:'Inter', system-ui, sans-serif;--mono:'JetBrains Mono', 'Courier New', monospace;--maxw:760px;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{display:block;max-width:100%;}
+a{color:var(--link);}
+h1,h2,h3{font-family:var(--display);letter-spacing:-0.01em;color:var(--ink);margin:0;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,246,243,0.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;}
+.nav .brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:0.85rem;font-weight:500;color:var(--ink);text-decoration:none;}
+.nav .brand .dot{color:var(--accent);}
+.nav .brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line);}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;}
+.nav a.navlink{text-decoration:none;font-size:0.88rem;color:var(--ink-soft);font-weight:500;transition:color .15s ease;}
+.nav a.navlink:hover{color:var(--accent);}
+.nav-toggle{display:none;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:0.92rem;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:1px solid transparent;}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);font-family:var(--mono);}
+.btn-ghost:hover{border-color:var(--ink);}
+.article-header{padding:56px 0 32px;}
+.breadcrumb{font-family:var(--mono);font-size:0.78rem;color:var(--ink-faint);margin-bottom:20px;text-decoration:none;display:inline-block;}
+.breadcrumb:hover{color:var(--accent);}
+.eyebrow{font-family:var(--mono);font-size:0.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;display:block;margin-bottom:14px;}
+.article-header h1{font-size:clamp(1.9rem, 3.4vw, 2.5rem);line-height:1.18;font-weight:700;margin-bottom:16px;}
+.meta{font-family:var(--mono);font-size:0.8rem;color:var(--ink-faint);}
+.author{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:0.92rem;color:var(--ink-soft);}
+.author a{color:var(--accent);font-weight:600;text-decoration:none;}
+.author a:hover{text-decoration:underline;}
+.hero-figure{margin:0 0 40px;}
+.hero-figure img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:var(--radius);display:block;}
+article.content{padding-bottom:64px;font-size:1.05rem;color:var(--ink);}
+article.content p{margin:0 0 22px;color:var(--ink-soft);}
+article.content h2{font-size:1.4rem;font-weight:700;margin:44px 0 16px;color:var(--ink);}
+article.content h3{font-size:1.15rem;font-weight:600;margin:32px 0 12px;color:var(--ink);}
+article.content ul,article.content ol{margin:0 0 22px;padding-left:22px;color:var(--ink-soft);}
+article.content li{margin-bottom:8px;}
+article.content strong{color:var(--ink);}
+article.content em{font-style:italic;}
+article.content code{font-family:var(--mono);font-size:0.9em;background:var(--accent-soft);padding:1px 6px;border-radius:5px;color:var(--ink);}
+.pull-quote{background:var(--ink);border-radius:var(--radius);padding:32px 34px;margin:36px 0;position:relative;overflow:hidden;}
+.pull-quote p{font-family:var(--display);font-size:1.15rem;font-weight:600;color:#fff;line-height:1.45;margin:0;}
+hr.rule{border:none;border-top:1px solid var(--line);margin:44px 0;}
+.article-footer{padding:32px 0 64px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.article-footer a{font-family:var(--mono);font-size:0.85rem;text-decoration:none;color:var(--accent);}
+footer.site{background:var(--ink);color:#EDEFEC;padding:64px 0 32px;}
+.footer-head{max-width:1080px;margin:0 auto;padding:0 28px 44px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;border-bottom:1px solid rgba(255,255,255,0.12);}
+footer.site h2{color:#fff;font-size:clamp(1.6rem, 2.4vw, 2rem);margin-bottom:14px;}
+footer.site .lede{color:#AEBAB8;font-size:1rem;max-width:44ch;}
+.copy-btn{background:none;border:none;color:#7F9188;font-family:var(--mono);font-size:0.72rem;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline;}
+.copy-btn:hover{color:#8FD6B8;}
+.footer-bottom{max-width:1080px;margin:0 auto;padding:26px 28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:0.8rem;color:#7F9188;}
+.footer-bottom .badges{display:flex;gap:8px;}
+.chip{font-family:var(--mono);font-size:0.72rem;color:var(--ink);background:var(--accent-soft);border:1px solid #CFE6DA;padding:5px 11px;border-radius:100px;}
+.footer-bottom .chip{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#AEBAB8;}
+@media (max-width:860px){
+.footer-head{grid-template-columns:1fr;}
+.nav ul{position:fixed;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow-y:auto;transition:max-height .25s ease;}
+.nav ul.open{max-height:min(70vh, 500px);}
+.nav ul li{width:100%;}
+.nav a.navlink{display:block;padding:14px 28px;border-top:1px solid var(--line);}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;}
+}
+@media (max-width:700px){
+.hero-figure img{max-height:280px;}
+.wrap{padding:0 20px;}
+.article-header{padding:48px 0 28px;}
+}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto;}
+*{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+.btn{font-family:var(--body);cursor:pointer;justify-content:center;}
+.btn-primary{background:var(--ink);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,33,43,0.18);}
+.nav ul{align-items:center;}
+.nav-cta{padding:9px 16px;font-size:0.85rem;}
+footer.site .lede{margin-bottom:22px;}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;}
+.footer-links .btn-ghost{border-color:rgba(255,255,255,0.25);color:#fff;}
+.contact-direct{margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:#AEBAB8;}
+.contact-direct a{color:#fff;text-decoration:none;}
+.contact-direct a:hover{color:#8FD6B8;}
+.copy-btn{color:#AEBAB8;font-size:0.75rem;}
+form.contact{display:flex;flex-direction:column;gap:14px;}
+form.contact label{font-family:var(--mono);font-size:0.75rem;color:#AEBAB8;display:flex;flex-direction:column;gap:6px;}
+form.contact input,form.contact textarea,form.contact select{font:inherit;font-family:var(--body);font-size:0.95rem;color:#fff;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:8px;padding:11px 13px;}
+form.contact select option{color:#14212B;}
+form.contact textarea{min-height:110px;resize:vertical;}
+form.contact .btn-primary{background:#fff;color:var(--ink);align-self:flex-start;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.footer-bottom p{color:#9DAEA6;}
+@media (max-width:860px){
+  .nav ul{position:absolute;top:100%;}
+  .nav-cta{margin:14px 28px;}
+  .nav-toggle{width:40px;height:40px;font-size:1.1rem;color:var(--ink);}
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Technical SEO audit: the 15-point checklist before a redesign or launch",
+ "description": "Technical SEO audit: 15 points to check before a redesign or site launch (indexing, robots, crawl, performance), with tools and priorities.",
+ "image": "https://beranto-seo.com/images/portrait-redaction-audit-seo-technique.webp",
+ "mainEntityOfPage": "https://beranto-seo.com/en/blog/technical-seo-audit",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/en/about"
+ },
+ "publisher": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a technical SEO audit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is the analysis of the technical elements that let a site be crawled, indexed and displayed correctly by Google: robots.txt, sitemap, indexing, redirects, tags, performance, mobile compatibility, security and structured data."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does a technical SEO audit take?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The duration depends on the site's size, its technical complexity and the quality of the access provided. A small showcase site is handled faster than an online shop with several thousand pages."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which tools should you use for a technical audit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The basic tools are Google Search Console, a crawler such as Screaming Frog, PageSpeed Insights and Google's Rich Results Test. For very large sites, server log analysis completes the diagnosis."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How often should you repeat a technical audit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Before any redesign or migration, after an unexplained traffic drop, and at least once a year for a site that changes regularly. A monthly check of Search Console helps spot anomalies between two audits."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="nav">
+<a class="brand" href="/en/">
+<img src="/images/Beranto-Logo-Vector.svg" alt="Herinirina Beranto, SEO logo" width="36" height="36" class="brand-logo">
+<span class="brand-text">Beranto <span class="dot">.</span> seo</span>
+</a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul id="navList">
+      <li><a class="navlink" href="/en/case-studies">Case studies</a></li>
+      <li><a class="navlink" href="/en/#methode">Process</a></li>
+      <li><a class="navlink" href="/en/blog/" aria-current="page" style="color:var(--accent);">Blog</a></li>
+      <li><a class="navlink" href="/en/about">About</a></li>
+      <li><a class="navlink" href="/blog/audit-seo-technique" hreflang="fr" lang="fr">FR</a></li>
+      <li><a class="btn btn-primary nav-cta" href="#contact">Contact me</a></li>
+    </ul>
+</div>
+</header>
+<main>
+<div class="wrap article-header">
+<a class="breadcrumb" href="/en/blog/">← Back to the blog</a>
+<span class="eyebrow">Technical SEO</span>
+<h1>Technical SEO audit: the 15-point checklist before a redesign or launch</h1>
+<span class="meta">30 November 2026 · 14 min read</span>
+<div class="author">Written by <a href="/en/about">Beranto</a></div>
+</div>
+<div class="wrap">
+<figure class="hero-figure">
+<img src="/images/portrait-redaction-audit-seo-technique.webp" alt="Beranto at his desk with a laptop, carrying out a technical SEO audit before a website redesign" width="1200" height="440" fetchpriority="high">
+</figure>
+<article class="content">
+<p>A <strong>technical SEO audit</strong> checks that <strong>Google</strong> and other search engines can crawl, understand and index a site correctly. It is the step most often skipped before a <strong>redesign</strong> or launch, yet it is the one that prevents the most damage: a robots.txt file left blocking, a forgotten noindex tag or missing redirects are enough to make a site vanish from the results overnight.</p>
+<p>I carry out technical audits as a freelancer, in French and English, for over seven years. The checklist below is the one I apply before a redesign or go-live. It starts from <strong>crawling</strong> and <strong>indexing</strong>, then moves on to architecture, tags and <strong>performance</strong>. It suits a showcase site as well as an online shop.</p>
+<h2>What is a technical SEO audit, and when should you run one?</h2>
+<p>A <strong>technical audit</strong> analyses everything that determines a site's ability to be crawled and indexed, regardless of writing quality. It differs from the editorial audit (content quality, keywords, <a href="/en/blog/search-intent">search intent</a>) and from the popularity audit (inbound links). In practice, a complete <strong>website audit</strong> covers all three, but the technical part comes first: there is no point optimising content that Google cannot index.</p>
+<p>Four situations make this <strong>SEO audit</strong> essential:</p>
+<ul><li><strong>Before a redesign</strong>: to identify what works and must be kept (URLs that bring traffic, structure, linking).</li>
+<li><strong>Before a launch</strong>: to check that a new site is not blocked by its staging settings.</li>
+<li><strong>After a migration</strong> of host, domain or CMS, whose risks are detailed in my article on <a href="/en/blog/site-migration-seo">site migration</a>.</li>
+<li><strong>When traffic drops</strong> for no obvious reason, or when pages do not appear in Google.</li></ul>
+<h2>Before you start: the tools and access to gather</h2>
+<p>A good audit rests on reliable <strong>data</strong>, not on a single screenshot. Gather this access before launching the analysis:</p>
+<ul><li><strong>Google Search Console</strong>: the reference source for indexing, crawl errors and search performance. It must belong to the company, not the provider.</li>
+<li><strong>A crawler</strong> (Screaming Frog, Sitebulb or equivalent): it simulates a robot's visit and reports HTTP codes, tags, redirects and page depth.</li>
+<li><strong>PageSpeed Insights</strong> and the Core Web Vitals report in Search Console, for performance.</li>
+<li><strong>Google's Rich Results Test</strong>, for structured data.</li>
+<li><strong>Access to the CMS or hosting</strong> and, if possible, server logs, to see what robots really crawl.</li>
+<li><strong>An export of the existing site</strong> (URL list, traffic per page) when the audit comes before a redesign.</li></ul>
+<p>These <strong>tools</strong> do not replace <strong>analysis</strong>: they flag symptoms, and interpretation determines what is really a <strong>problem</strong>.</p>
+<h2>The 15-point technical SEO audit checklist</h2>
+<p>The points are ordered as I check them: first what governs crawling and indexing, then architecture, then page signals, finally performance and security. A blockage at step 1 makes the following ones secondary.</p>
+<ol><li>The robots.txt file</li><li>The XML sitemap</li><li>Actual page indexing</li><li>Meta robots tags and X-Robots-Tag</li><li>Canonical tags</li><li>HTTP response codes</li><li>Redirects</li><li>Architecture and internal linking</li><li>URL structure</li><li>Title tags, meta descriptions and headings</li><li>Duplicate content and cannibalisation</li><li>Performance and Core Web Vitals</li><li>Mobile compatibility</li><li>HTTPS and security</li><li>Structured data</li></ol>
+<h2>Crawling and indexing: points 1 to 5</h2>
+<p>This is the foundation of any <strong>technical SEO audit</strong>. If a <strong>search engine</strong> cannot crawl a page, or decides not to index it, no other optimisation will have any effect on <strong>rankings</strong>.</p>
+<h3>1. The robots.txt file</h3>
+<p>The <code>robots.txt</code> file, placed at the root of the domain, tells <strong>robots</strong> which areas they may crawl. Check that it exists, returns a 200 code, blocks neither the pages to index nor the resources needed to render them (CSS, JavaScript, images) and declares the sitemap address.</p>
+<p>Two mistakes come up often: a <code>Disallow: /</code> directive inherited from staging, and confusion between blocking crawling and deindexing. A page blocked in robots.txt can still appear in Google, without a description, if other pages link to it. To remove it from the index, you need a noindex tag, and the page must remain crawlable for Google to read it. Robots.txt is also used to manage generative AI robots' access, a choice to make consciously, which I develop in my article on <a href="/en/blog/ai-search-optimisation-geo-aeo">AI search optimisation</a>.</p>
+<h3>2. The XML sitemap</h3>
+<p>The XML sitemap lists the URLs you want indexed. It should contain only pages that return 200, are indexable and canonical: no redirects, no 404 errors, no noindex pages. Submit it in Search Console and compare the number of submitted URLs with the number of indexed ones: a large gap is a signal to investigate. A file is limited to 50,000 URLs or 50 MB uncompressed. Beyond that, use a sitemap index.</p>
+<h3>3. Actual page indexing</h3>
+<p>Open the "Pages" report in Search Console. It shows how many pages are indexed and why the others are not. Examine first the statuses "Crawled - currently not indexed", "Discovered - currently not indexed", "Page with redirect" and "Excluded by 'noindex' tag". Each has a different cause, and the most frequent is detailed in my article on the <a href="/en/blog/crawled-currently-not-indexed">"crawled, currently not indexed"</a> status.</p>
+<p>Also compare this figure with what you expect. A 300-page site with only 40 indexed pages has an <strong>indexing</strong> problem first, not necessarily a content problem.</p>
+<h3>4. Meta robots tags and X-Robots-Tag</h3>
+<p>Run a <strong>crawl</strong> of the site and list all pages set to noindex or nofollow. Some are intended (thank-you pages, internal search results, login pages), others are accidents: a strategic page set to noindex will never rank. Do not forget the <code>X-Robots-Tag</code> HTTP header, which can have the same effect without showing anything in the page's code, notably on PDF files.</p>
+<h3>5. Canonical tags</h3>
+<p>The canonical tag tells Google which version of a page to treat as the reference. Check that each indexable page carries a self-referencing canonical (pointing to itself), that canonicals target URLs returning 200 without redirect and that they do not contradict the sitemap. It is a hint, not a directive: Google may ignore it if it judges another URL more relevant. A badly configured canonical can block the indexing of whole sections of a site, as I show in the article on <a href="/en/blog/canonical-tag-errors">canonical tag errors</a>.</p>
+<h2>Architecture and site statuses: points 6 to 9</h2>
+<p>Once indexing is under control, look at how the site is built and how robots move from page to page. This is also the most sensitive block during a redesign, since this is where URLs that carried <strong>traffic</strong> get lost.</p>
+<h3>6. HTTP response codes</h3>
+<p>A full crawl gives the breakdown of codes: 200 (page available), 301 and 302 (redirects), 404 (not found), 410 (gone), 5xx (server error). 5xx errors are the most urgent: they signal a failing server and, if they persist, Google reduces crawl frequency. For 404s, distinguish those receiving internal or external links, which need fixing, from those with no consequence. Finally watch for "soft 404s", empty or error pages that nevertheless return a 200 code.</p>
+<h3>7. Redirects</h3>
+<p>Permanent redirects use 301. Check for the absence of chains (A to B to C) and loops, which waste crawl time and slow down display, and make internal links point directly to the final URL. Also check the four variants of the <strong>domain</strong> (http and https, with and without www): only one should return 200, and the other three redirect to it with a 301. The same vigilance applies to subdomains and to the old <strong>domains</strong> of a company that has changed its name.</p>
+<h3>8. Architecture and internal linking</h3>
+<p>Measure click depth: important pages should remain accessible within three clicks or fewer from the home page, a practical rule rather than a Google rule. Spot orphan pages, present in the sitemap but with no internal link, as well as pages receiving very few links. Coherent linking helps robots discover pages and signals each one's relative importance. The logic of grouping by theme is detailed in my article on <a href="/en/blog/topic-clusters-internal-linking">topic clusters</a>.</p>
+<h3>9. URL structure</h3>
+<p>Short, readable, lowercase URLs, without needless parameters or session IDs, make crawling and understanding easier. Check consistency (with or without trailing slash), the absence of duplicates generated by sort or filter parameters and how pagination is handled. Before a redesign, this is the moment to decide the target structure: changing a URL that ranks has a cost, so each change must be justified and redirected.</p>
+<h2>Page signals and content: points 10 and 11</h2>
+<p>Here, technical work meets <strong>content</strong>. These points do not require rewriting a site, but making sure each page sends a clear and distinct signal.</p>
+<h3>10. Title tags, meta descriptions and headings</h3>
+<p>Export the tags from the crawl and look for gaps and duplicates: a title missing or identical across several pages, an empty meta description, several H1s with no logic, titles that are too long. Each page should have a unique title that expresses its subject with the main keyword, aiming for about 60 characters to limit truncation. Good <a href="/en/blog/seo-keyword-research">keyword research</a> upstream makes this step much simpler.</p>
+<h3>11. Duplicate content and cannibalisation</h3>
+<p>A technical audit spots identical or near-identical content: copied product descriptions, printable versions, URLs with parameters, tag pages. Also spot pages targeting the same keyword and competing in the results. The solution varies by case: merge, redirect, canonical or differentiating intent. The subject is covered in detail in my article on <a href="/en/blog/keyword-cannibalisation">keyword cannibalisation</a>.</p>
+<h2>Performance, mobile and security: points 12 to 15</h2>
+<p>Last block: what affects the user's experience and the trust given to the site. These points weigh on real <strong>performance</strong>, and therefore on long-term <strong>results</strong>.</p>
+<h3>12. Performance and Core Web Vitals</h3>
+<p>Core Web Vitals measure real experience: LCP (display of the main content, to keep under 2.5 seconds), INP (responsiveness to interactions, under 200 milliseconds) and CLS (visual stability, under 0.1). The Search Console report relies on field data, from real users, whereas PageSpeed Insights adds a lab measurement. Common levers: compress and size images (WebP format), defer non-critical JavaScript, preload fonts and limit third-party scripts.</p>
+<h3>13. Mobile compatibility</h3>
+<p>Google indexes the mobile version of pages (mobile-first indexing). Content, tags, internal links and structured data present on desktop must therefore exist on mobile too. Test typical pages on a real phone: legibility without zooming, tap targets sufficiently spaced, a working menu, no hidden content that does not exist in the mobile version.</p>
+<h3>14. HTTPS and security</h3>
+<p>All pages must be served over HTTPS with a valid certificate, and any HTTP request must redirect to the secure version. Look for mixed content (images or scripts loaded over HTTP on an HTTPS page). Also check for signs of hacking, a point often forgotten: unknown indexed pages, strange redirects to other domains, injected content visible only to robots. A <code>site:yourdomain.com</code> search followed by a look in Search Console is often enough to detect it.</p>
+<h3>15. Structured data</h3>
+<p>Structured data (schema.org markup, in JSON-LD format) helps search engines understand a page's nature: article, business, product, breadcrumb. Test typical pages with Google's Rich Results Test and consult the enhancement reports in Search Console. The markup must describe the content actually visible on the page. Fix errors first, warnings come after.</p>
+<div class="pull-quote"><p>A technical SEO audit is not there to produce one more report: it is there to decide what to fix first, and to check that the fix had an effect.</p></div>
+<h2>Depending on your site: JavaScript, multilingual, e-commerce</h2>
+<p>Some sites need extra checks on top of the 15 points:</p>
+<ul><li><strong>JavaScript site</strong>: check that content and links are present in the rendered HTML, with Search Console's URL Inspection tool. Content that only appears after a user action may not be seen.</li>
+<li><strong>Multilingual site</strong>: hreflang tags must be reciprocal, with one language per URL and consistent canonicals. If you manage several domains or subdomains, each property must be monitored in Search Console.</li>
+<li><strong>Online shop</strong>: faceted navigation, out-of-stock products, variants and pagination are the main sources of duplicate pages and wasted crawl.</li></ul>
+<h2>How to prioritise the problems found</h2>
+<p>A crawl sometimes returns several hundred alerts, and not all are equal. I sort by two criteria: impact on <strong>visibility</strong> and effort to fix.</p>
+<ul><li><strong>Critical</strong>: anything that prevents crawling or indexing of important pages (blocking robots.txt, accidental noindex, 5xx errors, wrong canonicals). Fix first.</li>
+<li><strong>Important</strong>: chained redirects, orphan pages, duplicate titles, degraded performance on pages that carry traffic.</li>
+<li><strong>Nice to have</strong>: marginal optimisations, such as meta description length or missing alt attributes on decorative images. Handle when the rest is stable.</li></ul>
+<p>A quick fix on a strategic page is worth more than a complete clean-up of pages with no consequence.</p>
+<h2>Before a redesign or launch: the checklist to validate</h2>
+<p>The riskiest moment is not the audit, it is going live. Here is what I check before switching over:</p>
+<ul><li>A full export of the old URLs (crawl, Search Console, analytics), with the pages that carry traffic and links.</li>
+<li>A 301 redirect plan, old URL to new URL, tested on staging.</li>
+<li>A test site closed to robots (password or noindex) until it is published, and that protection removed at launch: forgetting this is a classic mistake.</li>
+<li>A production robots.txt without the <code>Disallow: /</code> inherited from the test site.</li>
+<li>Title, meta, canonical and heading tags carried over to the new site, with no loss of SEO content.</li>
+<li>An updated XML sitemap, submitted in Search Console.</li>
+<li>Measurement tools in place (analytics, Search Console, rank tracking) before the switch, to keep a baseline for comparison.</li>
+<li>Close monitoring of crawl errors, indexing and traffic during the weeks after launch.</li></ul>
+<h2>What a good audit report looks like</h2>
+<p>A useful <strong>report</strong> is not just a list of errors exported from a tool. It must let the <strong>team</strong> in charge of the site (developers, writers, marketing manager) know what to do, and in what order:</p>
+<ul><li>a summary of the main findings, in plain language;</li>
+<li>for each problem, the evidence (screenshot, URLs concerned), the impact and the recommended fix;</li>
+<li>a priority (critical, important, nice to have) and an effort estimate;</li>
+<li>an owner responsible for each fix;</li>
+<li>a follow-up plan: which indicators to recheck, and when.</li></ul>
+<p>Finally, compare your site with your direct <strong>competitors</strong>: speed, structure, volume of indexed pages. The aim is not to copy them, but to know where you are behind on the criteria that matter in your sector. If you are unsure how to choose a provider to carry out this audit, here are the <a href="/en/blog/how-to-choose-seo-expert">questions to ask before signing</a>.</p>
+<hr class="rule">
+<h3>How I carry out a technical audit</h3>
+<p>I prefer my work to be judged on concrete evidence. I start with a review (Search Console, full crawl, indexing, pages already carrying traffic), then hand over a prioritised report that the team can apply without me. My clients keep ownership of their access and data, and I document what I change. You can see detailed examples in my <a href="/en/case-studies">case studies</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is a technical SEO audit?</h3>
+<p>It is the analysis of the technical elements that let a site be crawled, indexed and displayed correctly by Google: robots.txt, sitemap, indexing, redirects, tags, performance, mobile compatibility, security and structured data.</p>
+<h3>How long does a technical SEO audit take?</h3>
+<p>The duration depends on the site's size, its technical complexity and the quality of the access provided. A small showcase site is handled faster than an online shop with several thousand pages.</p>
+<h3>Which tools should you use for a technical audit?</h3>
+<p>The basic tools are Google Search Console, a crawler such as Screaming Frog, PageSpeed Insights and Google's Rich Results Test. For very large sites, server log analysis completes the diagnosis.</p>
+<h3>How often should you repeat a technical audit?</h3>
+<p>Before any redesign or migration, after an unexplained traffic drop, and at least once a year for a site that changes regularly. A monthly check of Search Console helps spot anomalies between two audits.</p>
+<h2>In summary</h2>
+<p>A well-run <strong>technical SEO audit</strong> answers a simple question: can Google crawl, understand and index my site as it is? Go through the 15 points in order, fix first what blocks indexing, and only switch over a redesign once redirects and access are validated. If you would like an outside view of your site before a launch, <a href="#contact">write to me</a>: I reply within 24 hours.</p>
+</article>
+</div>
+<div class="wrap article-footer">
+<a href="/en/blog/">← All articles</a>
+<a href="#contact">Discuss a content project →</a>
+</div>
+</main>
+<footer class="site" id="contact">
+  <div class="footer-head">
+    <div>
+      <h2>Let's work together.</h2>
+      <p class="lede">An SEO content project, a technical audit or an editorial overhaul? Get in touch and I'll reply within 24 hours.</p>
+      <div class="footer-links">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/herinirina-beranto-4b4932333" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="contact-direct">
+        <a href="mailto:herinirinaberanto@gmail.com">herinirinaberanto@gmail.com</a>
+        <button class="copy-btn" id="copyEmail" type="button">copy</button><br>
+        <a href="tel:+261342375859">+261 34 23 758 59</a> · Antananarivo, Madagascar
+      </p>
+    </div>
+    <form class="contact" id="contactForm" method="POST" action="https://formspree.io/f/xnpjywpw">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="language" value="en">
+        <input type="hidden" name="_subject" value="New message from beranto-seo.com (EN)">
+        <label>Name<input type="text" name="nom" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Project type
+        <select name="projet">
+          <option>SEO content writing</option>
+          <option>Technical audit</option>
+          <option>Editorial strategy</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p id="formStatus" role="status" style="font-size:0.9rem;color:#8FD6B8;margin:0;"></p>
+    </form>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Herinirina Beranto Rafalinjanahary · <a href="/mentions-legales" style="color:#C5CFCC" hreflang="fr">Legal notice (FR)</a> · <a href="/politique-de-confidentialite" style="color:#C5CFCC" hreflang="fr">Privacy (FR)</a></p>
+    <div class="badges"><span class="chip">Available for freelance work</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+var btn=document.getElementById('navToggle'),list=document.getElementById('navList');
+btn.addEventListener('click',function(){var open=list.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});
+list.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){list.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
+})();
+(function(){
+var c=document.getElementById('copyEmail');
+if(!c)return;
+c.addEventListener('click',function(){navigator.clipboard.writeText('herinirinaberanto@gmail.com').then(function(){var o=c.textContent;c.textContent='copied!';setTimeout(function(){c.textContent=o;},1800);});});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    st.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();st.textContent='Thank you, your message has been sent. I will reply within 24 hours.';}
+        else{st.textContent='Your message could not be sent. Please email me directly.';}
+      })
+      .catch(function(){st.textContent='Your message could not be sent. Please email me directly.';});
+  });
+})();
+</script>
+</body>
+</html>

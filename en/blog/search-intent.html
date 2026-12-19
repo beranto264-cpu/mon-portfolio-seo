@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Intent in SEO: How to Identify It | Beranto</title>
+<meta name="description" content="Search intent: definition, the 4 types and a 5-step method to identify it in Google results before writing your page.">
+<link rel="canonical" href="https://beranto-seo.com/en/blog/search-intent">
+<link rel="alternate" hreflang="fr" href="https://beranto-seo.com/blog/intention-de-recherche-seo">
+<link rel="alternate" hreflang="en" href="https://beranto-seo.com/en/blog/search-intent">
+<link rel="alternate" hreflang="x-default" href="https://beranto-seo.com/blog/intention-de-recherche-seo">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Search Intent in SEO: How to Identify It | Beranto">
+<meta property="og:description" content="Search intent: definition, the 4 types and a 5-step method to identify it in Google results before writing your page.">
+<meta property="og:url" content="https://beranto-seo.com/en/blog/search-intent">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://beranto-seo.com/images/portrait-redaction-intention-recherche.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search Intent in SEO: How to Identify It | Beranto">
+<meta name="twitter:description" content="Search intent: definition, the 4 types and a 5-step method to identify it in Google results before writing your page.">
+<meta name="twitter:image" content="https://beranto-seo.com/images/portrait-redaction-intention-recherche.webp">
+<link rel="preload" href="/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+
+
+<style>
+:root{--bg:#F5F6F3;--bg-card:#FFFFFF;--ink:#14212B;--ink-soft:#51636D;--ink-faint:#66777F;--accent:#1F7A5C;--accent-soft:#E4F1EA;--link:#1A56DB;--line:#DDE2DE;--radius:14px;--display:'Space Grotesk', system-ui, sans-serif;--body:'Inter', system-ui, sans-serif;--mono:'JetBrains Mono', 'Courier New', monospace;--maxw:760px;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+img,svg{display:block;max-width:100%;}
+a{color:var(--link);}
+h1,h2,h3{font-family:var(--display);letter-spacing:-0.01em;color:var(--ink);margin:0;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+header.site{position:sticky;top:0;z-index:50;background:rgba(245,246,243,0.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;}
+.nav .brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:0.85rem;font-weight:500;color:var(--ink);text-decoration:none;}
+.nav .brand .dot{color:var(--accent);}
+.nav .brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line);}
+.nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0;}
+.nav a.navlink{text-decoration:none;font-size:0.88rem;color:var(--ink-soft);font-weight:500;transition:color .15s ease;}
+.nav a.navlink:hover{color:var(--accent);}
+.nav-toggle{display:none;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:9px;font-weight:600;font-size:0.92rem;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:1px solid transparent;}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line);font-family:var(--mono);}
+.btn-ghost:hover{border-color:var(--ink);}
+.article-header{padding:56px 0 32px;}
+.breadcrumb{font-family:var(--mono);font-size:0.78rem;color:var(--ink-faint);margin-bottom:20px;text-decoration:none;display:inline-block;}
+.breadcrumb:hover{color:var(--accent);}
+.eyebrow{font-family:var(--mono);font-size:0.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;display:block;margin-bottom:14px;}
+.article-header h1{font-size:clamp(1.9rem, 3.4vw, 2.5rem);line-height:1.18;font-weight:700;margin-bottom:16px;}
+.meta{font-family:var(--mono);font-size:0.8rem;color:var(--ink-faint);}
+.author{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:0.92rem;color:var(--ink-soft);}
+.author a{color:var(--accent);font-weight:600;text-decoration:none;}
+.author a:hover{text-decoration:underline;}
+.hero-figure{margin:0 0 40px;}
+.hero-figure img{width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:var(--radius);display:block;}
+article.content{padding-bottom:64px;font-size:1.05rem;color:var(--ink);}
+article.content p{margin:0 0 22px;color:var(--ink-soft);}
+article.content h2{font-size:1.4rem;font-weight:700;margin:44px 0 16px;color:var(--ink);}
+article.content h3{font-size:1.15rem;font-weight:600;margin:32px 0 12px;color:var(--ink);}
+article.content ul,article.content ol{margin:0 0 22px;padding-left:22px;color:var(--ink-soft);}
+article.content li{margin-bottom:8px;}
+article.content strong{color:var(--ink);}
+article.content em{font-style:italic;}
+article.content code{font-family:var(--mono);font-size:0.9em;background:var(--accent-soft);padding:2px 6px;border-radius:4px;}
+.pull-quote{background:var(--ink);border-radius:var(--radius);padding:32px 34px;margin:36px 0;position:relative;overflow:hidden;}
+.pull-quote p{font-family:var(--display);font-size:1.15rem;font-weight:600;color:#fff;line-height:1.45;margin:0;}
+.tldr{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:var(--radius);padding:22px 26px;margin:0 0 32px;}
+article.content .tldr p{margin:0;color:var(--ink);}
+.author-box{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin:44px 0 0;}
+article.content .author-box p{margin:0;font-size:0.95rem;}
+hr.rule{border:none;border-top:1px solid var(--line);margin:44px 0;}
+.article-footer{padding:32px 0 64px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.article-footer a{font-family:var(--mono);font-size:0.85rem;text-decoration:none;color:var(--accent);}
+footer.site{background:var(--ink);color:#EDEFEC;padding:64px 0 32px;}
+.footer-head{max-width:1080px;margin:0 auto;padding:0 28px 44px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;border-bottom:1px solid rgba(255,255,255,0.12);}
+footer.site h2{color:#fff;font-size:clamp(1.6rem, 2.4vw, 2rem);margin-bottom:14px;}
+footer.site .lede{color:#AEBAB8;font-size:1rem;max-width:44ch;}
+.copy-btn{background:none;border:none;color:#7F9188;font-family:var(--mono);font-size:0.72rem;cursor:pointer;padding:0;margin-left:10px;text-decoration:underline;}
+.copy-btn:hover{color:#8FD6B8;}
+.footer-bottom{max-width:1080px;margin:0 auto;padding:26px 28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.footer-bottom p{font-size:0.8rem;color:#7F9188;}
+.footer-bottom .badges{display:flex;gap:8px;}
+.chip{font-family:var(--mono);font-size:0.72rem;color:var(--ink);background:var(--accent-soft);border:1px solid #CFE6DA;padding:5px 11px;border-radius:100px;}
+.footer-bottom .chip{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.14);color:#AEBAB8;}
+@media (max-width:860px){
+.footer-head{grid-template-columns:1fr;}
+.nav ul{position:fixed;top:60px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;border-bottom:1px solid var(--line);max-height:0;overflow-y:auto;transition:max-height .25s ease;}
+.nav ul.open{max-height:min(70vh, 500px);}
+.nav ul li{width:100%;}
+.nav a.navlink{display:block;padding:14px 28px;border-top:1px solid var(--line);}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer;}
+}
+@media (max-width:700px){
+.hero-figure img{max-height:280px;}
+.wrap{padding:0 20px;}
+.article-header{padding:48px 0 28px;}
+}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto;}
+*{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+}
+.btn{font-family:var(--body);cursor:pointer;justify-content:center;}
+.btn-primary{background:var(--ink);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,33,43,0.18);}
+.nav ul{align-items:center;}
+.nav-cta{padding:9px 16px;font-size:0.85rem;}
+footer.site .lede{margin-bottom:22px;}
+.footer-links{display:flex;gap:12px;flex-wrap:wrap;}
+.footer-links .btn-ghost{border-color:rgba(255,255,255,0.25);color:#fff;}
+.contact-direct{margin-top:26px;font-family:var(--mono);font-size:0.85rem;color:#AEBAB8;}
+.contact-direct a{color:#fff;text-decoration:none;}
+.contact-direct a:hover{color:#8FD6B8;}
+.copy-btn{color:#AEBAB8;font-size:0.75rem;}
+form.contact{display:flex;flex-direction:column;gap:14px;}
+form.contact label{font-family:var(--mono);font-size:0.75rem;color:#AEBAB8;display:flex;flex-direction:column;gap:6px;}
+form.contact input,form.contact textarea,form.contact select{font:inherit;font-family:var(--body);font-size:0.95rem;color:#fff;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);border-radius:8px;padding:11px 13px;}
+form.contact select option{color:#14212B;}
+form.contact textarea{min-height:110px;resize:vertical;}
+form.contact .btn-primary{background:#fff;color:var(--ink);align-self:flex-start;}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+.footer-bottom p{color:#9DAEA6;}
+@media (max-width:860px){
+  .nav ul{position:absolute;top:100%;}
+  .nav-cta{margin:14px 28px;}
+  .nav-toggle{width:40px;height:40px;font-size:1.1rem;color:var(--ink);}
+}
+.table-wrap{overflow-x:auto;margin:0 0 26px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);}
+article.content table{width:100%;border-collapse:collapse;font-size:0.92rem;min-width:560px;}
+article.content th{font-family:var(--mono);font-size:0.74rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent);text-align:left;background:var(--accent-soft);padding:12px 14px;}
+article.content td{padding:12px 14px;border-top:1px solid var(--line);color:var(--ink-soft);vertical-align:top;}
+article.content td:first-child{color:var(--ink);}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Search intent: how to identify it before writing a page",
+ "description": "Search intent: definition, the 4 types and a 5-step method to identify it in Google results before writing your page.",
+ "image": "https://beranto-seo.com/images/portrait-redaction-intention-recherche.webp",
+ "mainEntityOfPage": "https://beranto-seo.com/en/blog/search-intent",
+ "datePublished": "2026-10-28",
+ "dateModified": "2026-10-28",
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/en/about"
+ },
+ "publisher": {
+  "@type": "Person",
+  "name": "Herinirina Beranto Rafalinjanahary",
+  "url": "https://beranto-seo.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is search intent in SEO?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is the need that motivates a query: finding information, reaching a site, comparing options or taking action. It determines the type of content Google considers relevant for that query, far more than the words that make it up."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many types of search intent are there?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Four are generally distinguished: informational, navigational, commercial and transactional. Google uses its own terminology (Know, Do, Website, Visit-in-person) in the guidelines given to its evaluators, but the principle is the same."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do you find the search intent of a keyword?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "By reading the results page: type of pages ranking, dominant format, angle adopted, related questions. If you already have a site, Search Console completes the analysis by showing which queries your pages appear for."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you target several intents on one page?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is not recommended. A page trying to answer a definition, a comparison and a quote request fully satisfies none of those expectations. It is better to have one page per intent, linked together by internal linking."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can a tool determine search intent for me?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Some SEO tools automatically classify keywords by intent, which saves time on large lists. These classifications remain estimates: always check strategic keywords by reading the SERP."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site">
+<div class="nav">
+<a class="brand" href="/en/">
+<img src="/images/Beranto-Logo-Vector.svg" alt="Herinirina Beranto, SEO logo" width="36" height="36" class="brand-logo">
+<span class="brand-text">Beranto <span class="dot">.</span> seo</span>
+</a>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<ul id="navList">
+      <li><a class="navlink" href="/en/case-studies">Case studies</a></li>
+      <li><a class="navlink" href="/en/#methode">Process</a></li>
+      <li><a class="navlink" href="/en/blog/" aria-current="page" style="color:var(--accent);">Blog</a></li>
+      <li><a class="navlink" href="/en/about">About</a></li>
+      <li><a class="navlink" href="/blog/intention-de-recherche-seo" hreflang="fr" lang="fr">FR</a></li>
+      <li><a class="btn btn-primary nav-cta" href="#contact">Contact me</a></li>
+    </ul>
+</div>
+</header>
+<main>
+<div class="wrap article-header">
+<a class="breadcrumb" href="/en/blog/">← Back to the blog</a>
+<span class="eyebrow">SEO writing</span>
+<h1>Search intent: how to identify it before writing a page</h1>
+<span class="meta">22 October 2026 · 10 min read</span>
+<div class="author">Written by <a href="/en/about">Beranto</a>, SEO writer, over 7 years of experience</div>
+</div>
+<div class="wrap">
+<figure class="hero-figure">
+<img src="/images/portrait-redaction-intention-recherche.webp" alt="Beranto analysing a Google results page to determine the search intent of a query" width="1200" height="440" fetchpriority="high">
+</figure>
+<article class="content">
+<p>A page can be well written, well structured, properly optimised, and never take off. In most audits I run, the cause is not technical: the page answers a question that Google does not think the query is asking. It is a problem of <strong>search intent</strong>, and it is fixed before writing the first line, not after.</p>
+<p>In the article on <a href="/en/blog/seo-keyword-research"><strong>SEO keyword research</strong></a>, I recommended classifying each keyword by intent before handing it to a brief. This article details the next step: how to read that intent in practice, then how to turn it into content.</p>
+<div class="tldr"><p><strong>In short:</strong> <strong>search intent</strong> is the reason a user types a query: to find information, reach a specific site, compare or take action. You do not guess it, you read it in the <strong>Google results page (SERP)</strong>: the type of pages ranking, their format and their angle show what Google considers expected. What is left is to write the page that matches that expectation, not the one you would have liked to publish.</p></div>
+<h2>What is search intent?</h2>
+<p><strong>Search intent</strong> (or <strong>user intent</strong>) is the real need behind a query. Two users typing the same words do not necessarily expect the same thing, and conversely, two very different queries can aim at the same need.</p>
+<p>It must therefore be distinguished from the <strong>keyword</strong>. The keyword is what you type, intent is what you are trying to get. An example from this blog: the query <em>topic cluster</em> mostly calls for a definition and an overview, whereas <em>topic cluster example</em> signals a different need, a concrete model to reproduce. The two queries share two words, but they do not deserve the same page. That is why I devoted an article to each: <a href="/en/blog/topic-clusters-internal-linking"><strong>the structure of a topic cluster</strong></a> on one side, a <a href="/en/blog/topic-cluster-example"><strong>step-by-step topic cluster example</strong></a> on the other.</p>
+<h2>The four types of search intent</h2>
+<p>The most common classification distinguishes four main families. The first three (informational, navigational, transactional) come from research on user behaviour, notably the taxonomy proposed by Andrei Broder in 2002. The fourth, <strong>commercial intent</strong>, was added by SEO practitioners to isolate the comparison phase that precedes a purchase.</p>
+<div class="table-wrap"><table><thead><tr><th>Intent type</th><th>What the user wants</th><th>Example queries</th><th>Expected content</th></tr></thead><tbody>
+<tr><td><strong>Informational</strong></td><td>To understand, to learn</td><td>what is link building, how to write a meta description</td><td>Guide, definition, tutorial</td></tr>
+<tr><td><strong>Navigational</strong></td><td>To reach a specific site or page</td><td>Search Console login, Semrush</td><td>Official site, login page</td></tr>
+<tr><td><strong>Commercial</strong></td><td>To compare before choosing</td><td>best rank tracking tool, Semrush vs Ahrefs</td><td>Comparison, test, reviews</td></tr>
+<tr><td><strong>Transactional</strong></td><td>To take action (buy, book, get in touch)</td><td>freelance SEO writer, SEO audit quote</td><td>Service page, product page, form</td></tr></tbody></table></div>
+<p>Google, for its part, does not use these labels. In its guidelines for search quality evaluators, it classifies queries as <strong>Know</strong>, <strong>Do</strong>, <strong>Website</strong> and <strong>Visit-in-person</strong>. These guidelines are used to evaluate results, not to set a ranking, but they confirm the underlying idea: a query expresses a need, and a good result is one that satisfies it.</p>
+<p>A useful clarification: many queries have a <strong>mixed intent</strong>. The word "SEO" on its own can mean someone wanting a definition, a tool or a provider. In that case, the SERP itself shows a mix of formats, and it is a warning sign: it is better to target a more precise phrasing than to try to please everyone on one page.</p>
+<h2>Why search intent decides your ranking</h2>
+<p>Google tries to show the pages that best satisfy the need expressed. A page can therefore be excellent in substance and stay invisible if it does not match the expectation. Three situations come up often:</p>
+<ul><li><strong>A format that does not match</strong>: a service page targeting a query where Google only shows educational guides. The content is good, but the page is the wrong type.</li>
+<li><strong>A level that does not match</strong>: a very technical article for a beginner query, or the reverse. The user leaves the page, and the content does not answer what they were looking for.</li>
+<li><strong>Two pages for the same expectation</strong>: when two pieces of content serve the same intent, they compete. That is exactly the mechanism described in the article on <a href="/en/blog/keyword-cannibalisation"><strong>keyword cannibalisation</strong></a>.</li></ul>
+<div class="pull-quote"><p>You do not optimise a keyword. You answer an expectation, and the results page tells you which one.</p></div>
+<h2>How to identify search intent in 5 steps</h2>
+<p>No tool replaces reading the SERP. Here is the method I apply before each brief, with only a browser and, if the site already exists, Search Console as tools.</p>
+<h3>1. Read the results like a specification</h3>
+<p>Type the query (in private browsing, to limit the effect of your history) and look at the top ten results. Three questions are enough:</p>
+<ul><li><strong>What type of pages</strong> does Google rank: articles, service pages, product pages, comparisons, videos, forums?</li>
+<li><strong>What format</strong> dominates: definition, list, tutorial, comparison table?</li>
+<li><strong>What angle</strong>: general audience or expert, general or very practical?</li></ul>
+<p>If eight results out of ten are comparisons, the query has a <strong>commercial intent</strong>, whatever you may think of it.</p>
+<h3>2. Spot the enriched SERP elements</h3>
+<p><strong>People Also Ask</strong> blocks, the position zero snippet, <strong>AI Overviews</strong>, videos or local maps are all clues. They show which sub-questions Google associates with the query, and therefore which sections your page will need to cover.</p>
+<h3>3. Explore suggestions and related searches</h3>
+<p>Autocomplete and related searches at the bottom of the page reveal how users rephrase their need: adding "example", "price", "free", "reviews", "step by step". Each of these words refines the intent.</p>
+<h3>4. Cross-check with Search Console</h3>
+<p>If the page already exists, open the performance report and see which queries it actually appears for. When a page appears for queries far from its topic, or stagnates despite solid content, the intent is often poorly targeted. This report is also where you spot pages competing for the same query.</p>
+<h3>5. State the intent in one sentence</h3>
+<p>Before writing, note in the brief: <em>"The user wants [goal] and expects [format], at a [beginner or expert] level."</em> For example: <em>"The user wants to understand what search intent is and how to spot it, and expects an educational guide with a method, at a beginner to intermediate level."</em> If you cannot write this sentence, the query is not yet clear enough to commission.</p>
+<p>This sentence naturally belongs in the <strong>keyword / URL map</strong> I mention in the article on cannibalisation: each page is associated with a main query and an intent, which avoids commissioning the same content twice.</p>
+<h2>How to write a page that answers search intent</h2>
+<p>Once the intent is identified, writing follows a few simple principles.</p>
+<ul><li><strong>Answer from the first lines.</strong> The direct answer comes before the context. A busy reader finds it immediately, and a search engine or an AI can pick it up as is.</li>
+<li><strong>Name the intent in the title and H1.</strong> Words such as "how", "example", "comparison", "price" or "template" announce the type of answer.</li>
+<li><strong>Model subheadings on sub-questions.</strong> The SERP's related questions provide almost a ready-made outline.</li>
+<li><strong>Adopt the expected format</strong>: a numbered list for a method, a table for a comparison, a short definition for a concept.</li>
+<li><strong>Target only one intent per page.</strong> Mixing definition, comparison and service offer dilutes the message and sets up cannibalisation.</li>
+<li><strong>Add what the SERP does not yet contain.</strong> Merely rephrasing the top ten results gives no reason to rank you. A lived example, a proven method or first-hand data bring what Google calls, in its guidance on <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" target="_blank" rel="noopener">helpful, reliable content</a>, original value.</li></ul>
+<p>It is the same reasoning as <a href="/en/blog/eeat"><strong>EEAT</strong></a>: answering the intent is not enough, the answer must also be credible, with an identifiable author and experience that shows in the text.</p>
+<h3>An example from my audits</h3>
+<p>In the article on cannibalisation, I described a case where an overly generic pillar page was capturing queries that belonged to its satellite pages. The problem was not content quality but a <strong>confusion of intents</strong>: the pillar page answered detailed questions instead of giving an overview. The fix was to refocus it on its role, and to send precise questions to the pages meant for them. It is the principle I always recall in a <a href="/en/blog/topic-clusters-internal-linking"><strong>topic cluster</strong></a>: one intent, one page.</p>
+<h2>Search intent and AI search: what changes with GEO</h2>
+<p>Generative answer engines rephrase the user's question, then look for passages that answer it. This reinforces the importance of intent: content that knows precisely which question it answers is easier to pick up than text that circles around the subject.</p>
+<p>In practice, a passage is more likely to be usable when it is <strong>short, standalone and explicit</strong>: a two-sentence definition, a list of steps, a clear table, a question as a subheading followed by its answer. No technique guarantees being cited, and I remain cautious on this point in the article on <a href="/en/blog/ai-search-optimisation-geo-aeo"><strong>AI search optimisation</strong></a>. But a page that clearly answers a precise intent starts with an advantage, for classic results as well as generated answers.</p>
+<h2>Common mistakes when working on search intent</h2>
+<ul><li><strong>Starting from search volume</strong> without looking at the SERP. A heavily searched keyword can have an intent that does not match your offer.</li>
+<li><strong>Copying competitors' structure</strong> without adding anything. You end up with interchangeable content.</li>
+<li><strong>Targeting several intents on one page</strong>, for fear of missing traffic.</li>
+<li><strong>Freezing the analysis once and for all.</strong> Google's guidelines themselves state that the meaning of a query can evolve over time. Reread the SERP before each content update.</li>
+<li><strong>Relying only on an automatic classification tool.</strong> It gives an indication, never a certainty. Reading the results remains the decisive step.</li></ul>
+<h2>Frequently asked questions about search intent</h2>
+<h3>What is search intent in SEO?</h3>
+<p>It is the need that motivates a query: finding information, reaching a site, comparing options or taking action. It determines the type of content Google considers relevant for that query, far more than the words that make it up.</p>
+<h3>How many types of search intent are there?</h3>
+<p>Four are generally distinguished: informational, navigational, commercial and transactional. Google uses its own terminology (Know, Do, Website, Visit-in-person) in the guidelines given to its evaluators, but the principle is the same.</p>
+<h3>How do you find the search intent of a keyword?</h3>
+<p>By reading the results page: type of pages ranking, dominant format, angle adopted, related questions. If you already have a site, Search Console completes the analysis by showing which queries your pages appear for.</p>
+<h3>Can you target several intents on one page?</h3>
+<p>It is not recommended. A page trying to answer a definition, a comparison and a quote request fully satisfies none of those expectations. It is better to have one page per intent, linked together by internal linking.</p>
+<h3>Can a tool determine search intent for me?</h3>
+<p>Some SEO tools automatically classify keywords by intent, which saves time on large lists. These classifications remain estimates: always check strategic keywords by reading the SERP.</p>
+<hr class="rule">
+<h3>What to remember</h3>
+<p><strong>Search intent</strong> is the starting point of any page that needs to rank: it says what type of content to produce, from which angle and in which format. It is read in the SERP, summed up in one sentence in the brief, and checked before each content order. Well handled, it links the three topics covered in earlier articles: the <a href="/en/blog/seo-keyword-research"><strong>keyword list</strong></a> that feeds it, the <a href="/en/blog/topic-clusters-internal-linking"><strong>topic cluster</strong></a> that organises it, and the prevention of <a href="/en/blog/keyword-cannibalisation"><strong>cannibalisation</strong></a> that it makes almost automatic.</p>
+<div class="author-box"><p><strong>About the author.</strong> Beranto is an SEO writer (writing, technical SEO and editorial strategy) with over 7 years of experience. To see how these methods apply to real projects, see the <a href="/en/case-studies">case studies</a> or the <a href="/en/about">About</a> page.</p></div>
+</article>
+</div>
+<div class="wrap article-footer">
+<a href="/en/blog/">← All articles</a>
+<a href="#contact">Discuss an audit or a redesign →</a>
+</div>
+</main>
+<footer class="site" id="contact">
+  <div class="footer-head">
+    <div>
+      <h2>Let's work together.</h2>
+      <p class="lede">An SEO content project, a technical audit or an editorial overhaul? Get in touch and I'll reply within 24 hours.</p>
+      <div class="footer-links">
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/herinirina-beranto-4b4932333" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="contact-direct">
+        <a href="mailto:herinirinaberanto@gmail.com">herinirinaberanto@gmail.com</a>
+        <button class="copy-btn" id="copyEmail" type="button">copy</button><br>
+        <a href="tel:+261342375859">+261 34 23 758 59</a> · Antananarivo, Madagascar
+      </p>
+    </div>
+    <form class="contact" id="contactForm" method="POST" action="https://formspree.io/f/xnpjywpw">
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="language" value="en">
+        <input type="hidden" name="_subject" value="New message from beranto-seo.com (EN)">
+        <label>Name<input type="text" name="nom" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Project type
+        <select name="projet">
+          <option>SEO content writing</option>
+          <option>Technical audit</option>
+          <option>Editorial strategy</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p id="formStatus" role="status" style="font-size:0.9rem;color:#8FD6B8;margin:0;"></p>
+    </form>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Herinirina Beranto Rafalinjanahary · <a href="/mentions-legales" style="color:#C5CFCC" hreflang="fr">Legal notice (FR)</a> · <a href="/politique-de-confidentialite" style="color:#C5CFCC" hreflang="fr">Privacy (FR)</a></p>
+    <div class="badges"><span class="chip">Available for freelance work</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+var btn=document.getElementById('navToggle'),list=document.getElementById('navList');
+btn.addEventListener('click',function(){var open=list.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});
+list.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){list.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
+})();
+(function(){
+var c=document.getElementById('copyEmail');
+if(!c)return;
+c.addEventListener('click',function(){navigator.clipboard.writeText('herinirinaberanto@gmail.com').then(function(){var o=c.textContent;c.textContent='copied!';setTimeout(function(){c.textContent=o;},1800);});});
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('contactForm'),st=document.getElementById('formStatus');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    st.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        if(r.ok){f.reset();st.textContent='Thank you, your message has been sent. I will reply within 24 hours.';}
+        else{st.textContent='Your message could not be sent. Please email me directly.';}
+      })
+      .catch(function(){st.textContent='Your message could not be sent. Please email me directly.';});
+  });
+})();
+</script>
+</body>
+</html>
