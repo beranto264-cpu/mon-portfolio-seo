@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://beranto-seo.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url><loc>https://beranto-seo.com/apropos</loc></url>
   <url><loc>https://beranto-seo.com/cas-clients</loc></url>
@@ -76,7 +76,7 @@
   </url>
     <url>
     <loc>https://beranto-seo.com/en/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://beranto-seo.com/en/about</loc>
@@ -154,4 +154,12 @@
     <loc>https://beranto-seo.com/en/blog/eeat</loc>
     <lastmod>2026-08-15</lastmod>
   </url>
+  <url>
+  <loc>https://beranto-seo.com/strategie-editoriale-seo</loc>
+  <lastmod>2026-12-24</lastmod>
+</url>
+<url>
+  <loc>https://beranto-seo.com/en/content-strategy</loc>
+  <lastmod>2026-12-24</lastmod>
+</url>
 </urlset>
