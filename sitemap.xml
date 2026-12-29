@@ -2,13 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://beranto-seo.com/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/apropos</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/cas-clients</loc>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/strategie-editoriale-seo</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
-  <url><loc>https://beranto-seo.com/apropos</loc></url>
-  <url><loc>https://beranto-seo.com/cas-clients</loc></url>
+  <url>
+    <loc>https://beranto-seo.com/audit-seo-freelance</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
   <url>
     <loc>https://beranto-seo.com/blog/</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/blog/tarif-referencement-naturel</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/blog/recherche-mots-cles-seo</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/blog/redacteur-web-seo-freelance</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/blog/audit-seo-technique</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/blog/expert-referencement-naturel</loc>
+    <lastmod>2026-11-23</lastmod>
   </url>
   <url>
     <loc>https://beranto-seo.com/blog/externalisation-madagascar</loc>
@@ -27,8 +60,8 @@
     <lastmod>2026-10-22</lastmod>
   </url>
   <url>
-    <loc>https://beranto-seo.com/blog/recherche-mots-cles-seo</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://beranto-seo.com/blog/cannibalisation-seo-pages-qui-se-concurrencent</loc>
+    <lastmod>2026-10-13</lastmod>
   </url>
   <url>
     <loc>https://beranto-seo.com/blog/cocon-semantique-exemple</loc>
@@ -37,10 +70,6 @@
   <url>
     <loc>https://beranto-seo.com/blog/migration-site-preserver-seo</loc>
     <lastmod>2026-09-22</lastmod>
-  </url>
-  <url>
-    <loc>https://beranto-seo.com/blog/cannibalisation-seo-pages-qui-se-concurrencent</loc>
-    <lastmod>2026-10-13</lastmod>
   </url>
   <url>
     <loc>https://beranto-seo.com/blog/netlinking-backlinks-naturels</loc>
@@ -58,25 +87,9 @@
     <loc>https://beranto-seo.com/blog/eeat-conventions-editoriales</loc>
     <lastmod>2026-08-15</lastmod>
   </url>
-   <url>
-    <loc>https://beranto-seo.com/blog/expert-referencement-naturel</loc>
-    <lastmod>2026-11-23</lastmod>
-  </url>
-   <url>
-    <loc>https://beranto-seo.com/blog/audit-seo-technique</loc>
-    <lastmod>2026-11-30</lastmod>
-  </url>
-   <url>
-    <loc>https://beranto-seo.com/blog/redacteur-web-seo-freelance</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
   <url>
-    <loc>https://beranto-seo.com/blog/tarif-referencement-naturel</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-    <url>
     <loc>https://beranto-seo.com/en/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://beranto-seo.com/en/about</loc>
@@ -87,6 +100,14 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://beranto-seo.com/en/content-strategy</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/en/technical-seo-audit-services</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://beranto-seo.com/en/blog/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
@@ -95,12 +116,12 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://beranto-seo.com/en/blog/freelance-seo-content-writer</loc>
-    <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
     <loc>https://beranto-seo.com/en/blog/seo-keyword-research</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://beranto-seo.com/en/blog/freelance-seo-content-writer</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://beranto-seo.com/en/blog/technical-seo-audit</loc>
@@ -154,12 +175,4 @@
     <loc>https://beranto-seo.com/en/blog/eeat</loc>
     <lastmod>2026-08-15</lastmod>
   </url>
-  <url>
-  <loc>https://beranto-seo.com/strategie-editoriale-seo</loc>
-  <lastmod>2026-12-24</lastmod>
-</url>
-<url>
-  <loc>https://beranto-seo.com/en/content-strategy</loc>
-  <lastmod>2026-12-24</lastmod>
-</url>
 </urlset>
